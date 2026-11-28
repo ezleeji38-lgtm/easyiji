@@ -12,6 +12,7 @@
 ## 자료실 글
 
 - [제미나이 노트북(옛 노트북LM) 플래시카드에 그림·스톱워치·복습 알림 추가](https://easyiji.netlify.app/news/gemini-notebook-flashcards-update.html): 구글이 11월 24일 공지한 플래시카드 새 기능 세 가지와 이용 대상(Workspace·개인 계정), 요금제별 사용 한도, 만드는 순서 정리 (2026-11-28)
+- [클로드 아티팩트를 맥·윈도우 앱으로 설치, 무료 포함 전 요금제 베타와 권한 정리](https://easyiji.netlify.app/news/claude-artifacts-install-as-app.html): 앤트로픽이 11월 24일 공개한 '앱으로 설치' 베타의 대상 요금제·필요 버전, 설치·삭제 순서, 권한 다섯 가지, 교육용 계정 제한 정리 (2026-11-28)
 - [EBS 'AI이솦' 11월 26일 오픈, 생성형 AI 5종 무료 실습과 이용 조건](https://easyiji.netlify.app/news/ebs-ai-esof-open.html): EBS가 2018년부터 운영한 이솦을 AI 교육 중심 'AI이솦'(ebsai.co.kr)으로 바꿔 11월 26일 열었다는 소식과 전환 일정, 생성형 AI 5종 실습 조건, 클래스 개설 방법 (2026-11-28)
 - [타이달, 12월 9일부터 AI로만 만든 곡 거부·삭제: 대상과 유통 조건](https://easyiji.netlify.app/news/tidal-ai-music-policy-december.html): 타이달이 11월 24일 발표한 AI 음악 규칙 변경(12월 9일부터 전부 AI로 만든 곡 거부·삭제, 유통사 전달 금지, AI 도움 곡은 허용)과 6월 정책과의 차이 (2026-11-28)
 - [중학교 5개 교과 디지털 도구·생성형 AI 수업 방안, 평가원 연구리포트 16호](https://easyiji.netlify.app/news/kice-middle-school-digital-tools.html): 한국교육과정평가원 11월 25일 연구리포트 제16호의 중학교 국어·사회·수학·과학·영어 디지털 도구 활용 방안, 교사 931명 설문, 생성형 AI 수업 예시, 정책 제언 정리 (2026-11-28)

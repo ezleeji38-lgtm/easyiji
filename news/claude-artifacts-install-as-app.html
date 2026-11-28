@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>클로드 아티팩트를 맥·윈도우 앱으로 설치, 무료 포함 전 요금제 베타와 권한 정리 | 이지 자료실</title>
+<link rel="canonical" href="https://easyiji.netlify.app/news/claude-artifacts-install-as-app.html">
+<meta name="description" content="앤트로픽이 11월 24일 클로드 아티팩트를 맥·윈도우 앱으로 설치하는 기능을 모든 요금제에 베타로 공개했습니다. 필요한 버전, 설치·삭제 순서, 권한 단계, 교육용 계정 제한을 공식 도움말로 정리했습니다.">
+<meta name="theme-color" content="#F6F7FB">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ezsy 이지">
+<meta property="og:title" content="클로드 아티팩트를 맥·윈도우 앱으로 설치, 무료 포함 전 요금제 베타와 권한 정리">
+<meta property="og:description" content="클로드 '앱으로 설치(Install as app)' 베타의 대상 요금제와 필요한 버전, 설치·열기·삭제 순서, 다섯 가지 권한, 교육용 계정과 현재 제한 사항을 앤트로픽 공식 발표와 클로드 고객센터 기준으로 정리했습니다.">
+<meta property="og:url" content="https://easyiji.netlify.app/news/claude-artifacts-install-as-app.html">
+<meta property="og:image" content="https://easyiji.netlify.app/img/og-claude-artifacts-install-as-app.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="밝은 창가 책상 위 노트북 컴퓨터 화면에 글자 없는 작은 앱 창 세 개가 떠 있는 사진 위에 &#x27;클로드 아티팩트를 맥·윈도우 앱으로 설치&#x27; 제목과 &#x27;무료 포함 전 요금제 베타&#x27; 띠가 있고, 오른쪽에 Claude 앱 아이콘이 놓인 그림">
+<meta property="article:published_time" content="2026-11-28">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://easyiji.netlify.app/img/og-claude-artifacts-install-as-app.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<style>
+/* 노트형 글: 핵심 요약 → 그림 → 한눈에 보기 → 번호 붙은 소제목 → 참고 자료 → 쓴 사람 → 함께 읽을 글 */
+.post{max-width:760px;margin:0 auto}
+.crumb{margin:0 0 12px;font-size:14px;font-weight:700;color:var(--blue)}
+.post h1{font-size:clamp(28px,4.6vw,40px);line-height:1.35;margin:0 0 14px;text-wrap:balance}
+.post .dates{margin:0 0 26px;font-size:14px;line-height:1.7;color:var(--muted)}
+.summary{background:var(--blue-t);border-radius:16px;padding:22px 26px;margin:0 0 32px}
+.summary b{display:block;font-size:14px;letter-spacing:.04em;color:var(--blue);margin-bottom:8px}
+.post .summary ol{margin:0;padding-left:20px;display:grid;gap:8px}
+.post .summary li{margin:0;font-size:16.5px;line-height:1.85;color:var(--ink)}
+.post figure{margin:0 0 32px}
+.post figure img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}
+.post figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+.facts-wrap{overflow-x:auto;margin-bottom:8px}
+.facts{width:100%;border-collapse:collapse;font-size:16px;line-height:1.7}
+.facts th,.facts td{text-align:left;padding:13px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.facts th{width:24%;color:var(--muted);font-weight:600;white-space:nowrap}
+/* 읽기 편하게: 본문 17px, 줄간격 2.0, 소제목 위에 굵은 선 */
+.post h2{font-size:clamp(23px,3vw,28px);line-height:1.4;margin:60px 0 18px;padding-top:24px;border-top:1.5px solid var(--ink);text-wrap:balance}
+.post p{margin:0 0 22px;font-size:17px;line-height:2}
+.post ol,.post ul.points{padding-left:24px;margin:0 0 26px}
+.post li{margin-bottom:18px;font-size:17px;line-height:1.95}
+.post ol>li>b:first-child,.post ul.points>li>b:first-child{display:block;margin-bottom:4px;color:var(--ink)}
+.post ol:not(.sources)>li a,.facts a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.post .sources{padding-left:22px;margin:0 0 14px}
+.post .sources li{margin-bottom:8px;font-size:14.5px;line-height:1.75;color:var(--muted)}
+.sources a{color:var(--ink);word-break:break-word}
+.sources a:hover{color:var(--blue)}
+.post .src-note{font-size:14px;line-height:1.8;color:var(--muted)}
+.author{margin-top:64px;border:1.5px solid var(--ink);border-radius:20px;padding:26px;display:grid;gap:10px}
+.post .author p{margin:0;font-size:15px;line-height:1.8;color:var(--muted)}
+.post .author .label{font-size:13px;font-weight:700;color:var(--blue)}
+.post .author .who{font-size:21px;font-weight:700;color:var(--ink);letter-spacing:-.02em}
+.author .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.more{margin-top:48px}
+.post .more-h{margin:0 0 12px;font-size:20px;font-weight:700;line-height:1.5;color:var(--ink)}
+.more ul{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.post .more li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.6}
+.more li a:hover{color:var(--blue)}
+.more li span{color:var(--muted);font-size:13px;white-space:nowrap}
+.post .sched th{width:auto;padding:12px 12px}
+.post .sched td{font-size:15px;padding:12px 12px}
+.post .sched td:first-child{white-space:nowrap}
+@media (max-width:560px){.summary{padding:20px}.author{padding:22px}.post .more li{flex-direction:column;gap:2px}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://easyiji.netlify.app/#person",
+      "name": "이지연",
+      "alternateName": [
+        "ezsy 이지",
+        "Lee Jiyeon"
+      ],
+      "jobTitle": "AI융합 예술교육가",
+      "description": "AI융합 예술교육가, 중학교 보컬동아리 강사, 초등학교 늘봄 음악놀이 강사, 생성형 AI 강의자, Georgia Central University 경영학 박사과정 재학, 한국AI융합연구원 AI연구원",
+      "url": "https://easyiji.netlify.app/"
+    },
+    {
+      "@type": "Article",
+      "headline": "클로드 아티팩트를 맥·윈도우 앱으로 설치, 무료 포함 전 요금제 베타와 권한 정리",
+      "description": "앤트로픽이 11월 24일 클로드 아티팩트를 맥·윈도우 앱으로 설치하는 기능을 모든 요금제에 베타로 공개했습니다. 필요한 버전, 설치·삭제 순서, 권한 단계, 교육용 계정 제한을 공식 도움말로 정리했습니다.",
+      "datePublished": "2026-11-28",
+      "dateModified": "2026-11-28",
+      "inLanguage": "ko-KR",
+      "image": "https://easyiji.netlify.app/img/og-claude-artifacts-install-as-app.jpg",
+      "author": {
+        "@id": "https://easyiji.netlify.app/#person"
+      },
+      "publisher": {
+        "@id": "https://easyiji.netlify.app/#person"
+      },
+      "mainEntityOfPage": "https://easyiji.netlify.app/news/claude-artifacts-install-as-app.html",
+      "articleSection": "AI 도구"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="top">
+  <nav class="wrap nav" aria-label="주 메뉴">
+    <a class="logo" href="../index.html" aria-label="ezsy 이지 홈"><b class="brand">ezsy<em>이지</em></b><span>by 이지연</span></a>
+    <a class="btn ghost sm" href="../news.html">자료실 목록</a>
+  </nav>
+</header>
+<main>
+<section class="section" style="padding-top:56px">
+<article class="wrap post">
+  <p class="crumb">이지 자료실 · AI 도구</p>
+  <h1>클로드 아티팩트를 맥·윈도우 앱으로 설치, 무료 포함 전 요금제 베타와 권한 정리</h1>
+  <p class="dates"><time datetime="2026-11-28">2026년 11월 28일</time> 작성 · 글 이지연 · 앤트로픽 공식 발표(11.24)·클로드 고객센터 도움말과 릴리스 노트 기준(11.28 확인)</p>
+  <p class="greet">안녕하세요, AI융합 예술교육가 이지쌤 이지연입니다. 앤트로픽이 11월 24일(미국 시간) 클로드가 만든 아티팩트를 맥·윈도우 컴퓨터에 앱으로 설치하는 기능을 베타로 공개했고, 국내에서도 위키트리·AI타임스 등이 25~26일 이 소식을 전했습니다. 이 글에는 기능이 하는 일, 쓸 수 있는 요금제와 필요한 버전, 설치·열기·삭제 순서, 권한 단계, 교육용 계정과 현재 제한 사항을 클로드 고객센터 도움말 기준으로 정리했습니다.</p>
+  <div class="summary">
+    <b>핵심 요약</b>
+    <ol>
+      <li>앤트로픽은 11월 24일(미국 시간) 클로드 아티팩트를 맥·윈도우 앱으로 설치하는 '앱으로 설치(Install as app)' 기능을 베타로 공개했습니다. 설치한 앱은 자기 창과 아이콘을 갖고, 원래 아티팩트를 고치면 앱도 함께 바뀝니다.</li>
+      <li>대상은 Free·Pro·Max·Ultra·Team·Enterprise 모든 요금제이고, Claude for Mac 또는 Claude for Windows 6.28899.0 버전 이상이 필요합니다. 리눅스·웹·모바일에서는 쓸 수 없고, 앱을 열 때는 인터넷 연결과 로그인이 필요합니다.</li>
+      <li>앱이 알림, 키보드 단축키, 다른 창 위에 띄우기, 메뉴 막대 항목, 컴퓨터 전체 접근을 쓰려면 사용자가 하나씩 허용해야 합니다. 고객센터는 Claude for Teachers와 K-12(초·중·고) 조직에서는 전체 접근을 쓸 수 없다고 안내합니다.</li>
+    </ol>
+  </div>
+
+  <figure>
+    <img src="../img/claude-artifacts-install-as-app.webp" alt="밝은 창가 책상 위 노트북 컴퓨터 화면에 글자 없는 작은 앱 창 세 개가 떠 있는 사진 위에 &#x27;클로드 아티팩트를 맥·윈도우 앱으로 설치&#x27; 제목과 &#x27;무료 포함 전 요금제 베타&#x27; 띠가 있고, 오른쪽에 Claude 앱 아이콘이 놓인 그림" width="1600" height="900">
+    <figcaption>AI 생성 배경 이미지 · 오른쪽은 앱스토어의 Claude 앱 아이콘(Anthropic)</figcaption>
+  </figure>
+
+  <div class="facts-wrap"><table class="facts">
+    <tr><th>무엇을</th><td>클로드가 만든 아티팩트를 맥·윈도우 앱으로 설치하는 기능 '앱으로 설치(Install as app)' 베타</td></tr>
+    <tr><th>누가</th><td>앤트로픽(Anthropic)</td></tr>
+    <tr><th>언제</th><td>2026년 11월 24일(미국 시간) 공식 발표·릴리스 노트 게시, 베타로 차례대로 제공 중</td></tr>
+    <tr><th>대상</th><td>Free, Pro, Max, Ultra, Team, Enterprise 요금제(Team은 기본 켜짐, Enterprise는 소유자가 켜야 함)</td></tr>
+    <tr><th>쓰는 곳</th><td>Claude for Mac, Claude for Windows 6.28899.0 버전 이상. 리눅스·웹·모바일 제외</td></tr>
+    <tr><th>사용 한도</th><td>앱을 만드는 일과 앱이 클로드에 보내는 요청 모두 요금제 사용 한도에 포함</td></tr>
+  </table></div>
+
+  <h2>1. 아티팩트와 '앱으로 설치'는 무엇인가</h2>
+  <p>클로드 고객센터는 아티팩트를 클로드가 만들어 주는 결과물 가운데 다른 사람에게 보여 줄 만한 것으로 설명합니다. 디자인, 발표 자료, 문서, 대시보드, 작은 대화형 도구 등이 여기에 들고, 대화 옆에 열려 고치거나 공유할 수 있습니다. 아티팩트 자체는 무료 요금제를 포함한 모든 요금제에서 쓸 수 있습니다.</p>
+  <p>'앱으로 설치'는 이 아티팩트를 컴퓨터에 깔아 다른 프로그램처럼 여는 기능입니다. 설치한 앱은 클로드 화면 안이 아니라 자기 창과 아이콘으로 열리고, 아티팩트와 같은 방식으로 클로드와 커넥터(연결해 둔 외부 서비스)를 쓸 수 있습니다. 앱은 따로 만든 사본이 아니라 같은 아티팩트여서, 만든 사람이나 다른 편집자가 아티팩트를 고치면 앱도 함께 바뀝니다. 고객센터는 브라우저의 'Dock에 추가', '홈 화면에 추가' 같은 메뉴는 바로가기만 만들 뿐 이 기능과는 다르다고 적고 있습니다.</p>
+
+  <h2>2. 쓸 수 있는 요금제와 필요한 버전</h2>
+  <p>고객센터에 적힌 대상은 Free, Pro, Max, Ultra, Team, Enterprise 요금제이고, Claude for Mac 또는 Claude for Windows 6.28899.0 버전 이상이 필요합니다. Claude Desktop 설치 도움말에 적힌 운영체제 조건은 macOS 13(Ventura) 이상, Windows 10 이상입니다.</p>
+  <p>Team 요금제에서는 기본으로 켜져 있지만, 가장 높은 권한인 컴퓨터 전체 접근은 관리자가 켤 때까지 꺼져 있습니다. Enterprise 요금제에서는 소유자가 '조직 설정 &gt; 아티팩트'에서 켤 때까지 기능 전체가 꺼져 있습니다. 앤트로픽은 의료정보 보호 기준(HIPAA)에 맞춘 조직과 하이브리드 배포 환경에서는 쓸 수 없다고 밝혔습니다.</p>
+  <p>메뉴가 보이지 않으면 Claude Desktop을 업데이트하라고 고객센터는 안내합니다. 앱을 만드는 일과 앱이 클로드에 보내는 요청은 모두 요금제 사용 한도에 포함됩니다.</p>
+
+  <h2>3. 고객센터에 적힌 만들기·설치 순서</h2>
+  <p>앱은 채팅에서 원하는 앱을 설명해 만듭니다. 고객센터에는 메뉴 막대에 머무는 뽀모도로 타이머, 한 시간마다 스트레칭을 알려 주는 맥 앱, 폴더 속 사진 이름을 날짜로 바꾸는 윈도우 앱이 요청 예시로 적혀 있습니다. 설치 순서는 아래와 같습니다.</p>
+  <ol>
+    <li>Claude Desktop 기본 창에서 아티팩트를 엽니다.</li>
+    <li>아티팩트의 제목 메뉴를 열거나 아티팩트를 마우스 오른쪽 단추로 누릅니다.</li>
+    <li>'앱으로 설치'를 고릅니다.</li>
+    <li>'설치'를 눌러 확인합니다.</li>
+  </ol>
+  <p>'공유' 메뉴에서도 '앱으로 설치'를 찾을 수 있고, 어느 길로 설치하든 클로드는 설치 여부를 한 번 더 묻습니다. 따로 포장하거나 서명할 필요가 없고 클로드 계정으로 움직여 API 키나 별도 로그인이 필요 없다고 앤트로픽은 밝혔습니다.</p>
+
+  <h2>4. 앱 열기와 지우기</h2>
+  <p>맥에서는 홈 폴더의 응용 프로그램 폴더 안 'Claude Apps' 폴더에서 엽니다. 윈도우에서는 시작 메뉴의 'Claude Apps' 폴더나 바탕화면 바로가기로 엽니다. Claude Desktop의 '파일 &gt; 앱'에서도 열 수 있습니다.</p>
+  <p>메뉴 막대 항목이나 트레이 아이콘이 있는 앱은 창을 닫아도 계속 실행됩니다. 지울 때는 Claude Desktop의 '파일 &gt; 앱'에서 앱을 고르고 '제거'를 누릅니다. 맥에서는 앱이 휴지통으로 옮겨지고 윈도우에서는 바로가기가 지워집니다. 제거하면 허용해 둔 권한이 사라지지만 아티팩트 자체는 지워지지 않습니다.</p>
+
+  <h2>5. 권한은 어떻게 나뉘나</h2>
+  <p>앤트로픽은 권한을 세 단계로 설명했습니다. 기본 상태의 앱은 브라우저에서 할 수 있는 일만 하고, 앱 권한을 받으면 알림이나 단축키 같은 기능을 쓰며, 컴퓨터 전체 접근을 받으면 프로그램을 실행하고 파일을 읽고 바꾸고 지울 수 있습니다. 고객센터는 앱이 아래 기능을 쓰기 전에 하나씩 묻고, 사용자가 '허용' 또는 '허용 안 함'으로 답한다고 안내합니다.</p>
+  <div class="facts-wrap"><table class="facts sched">
+    <tr><th>권한</th><th>앱이 할 수 있는 일</th></tr>
+    <tr><td>알림</td><td>다른 앱을 쓰는 동안 알림 표시</td></tr>
+    <tr><td>키보드 단축키</td><td>다른 앱을 쓰는 동안 키 조합에 반응</td></tr>
+    <tr><td>다른 창 위에 띄우기</td><td>다른 창 위에 내용을 띄우고 화면의 마우스 위치 읽기</td></tr>
+    <tr><td>메뉴 막대·트레이</td><td>앱이 열려 있는 동안 맥 메뉴 막대 항목이나 윈도우 트레이 아이콘 표시</td></tr>
+    <tr><td>전체 접근</td><td>매번 묻지 않고 프로그램 실행, 파일 읽기·바꾸기·지우기</td></tr>
+  </table></div>
+  <p>'허용'은 앱의 한 버전에만 적용돼, 자기가 고친 것을 포함해 앱이 바뀔 때마다 클로드가 다시 묻습니다. 다만 앱이 다른 사이트에서 코드를 불러오면 그 부분은 새로 묻지 않고 바뀔 수 있다고 고객센터는 적고 있습니다.</p>
+  <p>전체 접근은 직접 만든 앱, 또는 Team·Enterprise에서 같은 조직 사람이 만든 앱에만 줄 수 있습니다. 개인 요금제(Free·Pro·Max·Ultra)에서는 본인 말고 다른 사용자가 모두 '조직 밖'으로 취급됩니다. 앤트로픽은 설치 전에 앱을 검토하지 않는다며, 믿을 수 있는 앱에만 전체 접근을 주라고 안내했습니다. 준 권한은 앱의 '권한' 메뉴에서 바꾸거나 거둘 수 있습니다.</p>
+
+  <h2>6. 교육용 계정과 현재 제한 사항</h2>
+  <p>고객센터의 현재 제한 사항에는 교육 항목이 따로 있습니다. Claude for Teachers와 K-12(초·중·고) 조직에서는 전체 접근을 쓸 수 없고, 앱 설치 자체가 꺼져 있거나 쓸 수 없을 수 있습니다. Claude for Teachers는 고객센터 안내에 따르면 인증을 거친 미국 K-12 학교 교육자에게 무료로 제공되는 교사용 요금제입니다.</p>
+  <p>그 밖에 Docs, Slides, Sheets 같은 템플릿으로 만든 아티팩트, 예전 방식의 아티팩트, Claude Cowork의 라이브 아티팩트는 설치할 수 없습니다. 고객센터 한국어판에는 메뉴 이름이 '앱으로 설치'로 적혀 있습니다. 베타가 끝나는 시기와 정식 출시 일정은 공식 발표와 도움말에 나오지 않습니다.</p>
+
+  <h2>참고 자료</h2>
+  <ol class="sources">
+    <li><a href="https://claude.com/resources/articles/install-as-app" target="_blank" rel="noopener">Claude 공식 「Turn artifacts into Mac and Windows apps」</a> (2026.11.24, 2026.11.28 확인)</li>
+    <li><a href="https://support.claude.com/ko/articles/18516354" target="_blank" rel="noopener">Claude 고객센터 「아티팩트를 앱으로 설치」</a>, <a href="https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app" target="_blank" rel="noopener">영문판 「Install an artifact as an app」</a> (2026.11.24 갱신, 2026.11.28 확인)</li>
+    <li><a href="https://support.claude.com/en/articles/12138966-release-notes" target="_blank" rel="noopener">Claude 고객센터 「Release notes」</a> (2026.11.24 항목 「Install artifacts as apps (beta)」, 2026.11.28 확인)</li>
+    <li><a href="https://support.claude.com/ko/articles/17153992" target="_blank" rel="noopener">Claude 고객센터 「아티팩트란 무엇이며 어떻게 사용하나요?」</a> (2026.11.28 확인)</li>
+    <li><a href="https://support.claude.com/ko/articles/10065433" target="_blank" rel="noopener">Claude 고객센터 「Claude Desktop 설치」</a> (2026.11.28 확인)</li>
+    <li><a href="https://support.claude.com/en/articles/15926041-claude-for-teachers-your-data-and-our-terms" target="_blank" rel="noopener">Claude 고객센터 「Claude for Teachers: your data and our terms」</a> (2026.11.28 확인)</li>
+    <li><a href="https://www.aitimes.com/news/articleView.html?idxno=217786" target="_blank" rel="noopener">AI타임스 「앤트로픽, 클로드로 누구나 PC 앱 제작·배포하도록 지원」</a> (2026.11.26)</li>
+    <li><a href="https://www.wikitree.co.kr/articles/1177815" target="_blank" rel="noopener">위키트리 「클로드, 대화 속 아티팩트를 윈도우·맥 앱으로 설치…하지만 오프라인에선 열리지 않는다」</a> (2026.11.25)</li>
+    <li><a href="https://www.macrumors.com/2026/11/25/claude-install-artifacts-desktop-apps/" target="_blank" rel="noopener">MacRumors 「Claude Now Lets You Install Artifacts as Desktop Apps」</a> (2026.11.25)</li>
+    <li><a href="https://www.testingcatalog.com/anthropic-now-allows-installing-artifacts-as-desktop-apps/" target="_blank" rel="noopener">TestingCatalog 「Anthropic now allows installing artifacts as desktop apps」</a> (2026.11.25)</li>
+  </ol>
+  <p class="src-note">앤트로픽 공식 발표 글, 클로드 고객센터 도움말 다섯 건(앱으로 설치 한국어판·영문판, 릴리스 노트, 아티팩트 안내, Desktop 설치, Claude for Teachers)을 2026년 11월 28일에 직접 열어 확인했습니다. 발표일 11월 24일은 공식 발표 글, 릴리스 노트, AI타임스·MacRumors 보도에 같게 나옵니다. 대상 요금제 여섯 가지와 필요한 버전 6.28899.0은 고객센터 한국어판·영문판과 TestingCatalog 보도가 같고, 권한 단계와 온라인·로그인 조건, 템플릿 아티팩트 제외는 공식 발표 글과 고객센터가 같습니다.</p>
+
+  <aside class="author">
+    <p class="label">이 글을 쓴 사람</p>
+    <p class="who">이지연 · ezsy 이지</p>
+    <p>AI융합 예술교육가, 중학교 보컬동아리 강사, 초등학교 늘봄 음악놀이 강사, 생성형 AI 강의자, Georgia Central University 경영학 박사과정 재학, 한국AI융합연구원 AI연구원.</p>
+    <div class="btns"><a class="btn" href="../index.html#collab">강의 문의하기</a><a class="btn ghost" href="../index.html#programs">강의 살펴보기</a><a class="btn ghost" href="../news.html">자료실 목록</a></div>
+  </aside>
+
+  <section class="more" aria-label="함께 읽을 글">
+    <p class="more-h">함께 읽을 글</p>
+    <ul>
+      <li><a href="claude-sheets-whiteboards-beta.html">클로드 시트·화이트보드 베타 공개, 쓸 수 있는 요금제와 하는 일 정리</a><span>AI 도구</span></li>
+      <li><a href="gemini-notebook-flashcards-update.html">제미나이 노트북(옛 노트북LM) 플래시카드에 그림·스톱워치·복습 알림 추가</a><span>AI 도구</span></li>
+      <li><a href="claude-duet.html">앱을 닫아도 일하는 AI 비서 「Claude Duet」, 챗봇과 무엇이 다른가</a><span>AI 도구</span></li>
+    </ul>
+  </section>
+</article>
+</section>
+</main>
+<footer><div class="wrap foot-base" style="padding-top:0"><span>© 2026 이지연 · ezsy 이지</span><a href="../index.html">홈으로 돌아가기</a></div></footer>
+<script>/* 목록에서 글을 열면 제목이 있는 맨 위부터 보이게 */(function(){if(location.hash)return;var u=0,end=Date.now()+1500;['wheel','touchstart','keydown','mousedown'].forEach(function(e){addEventListener(e,function(){u=1},{once:true,passive:true})});addEventListener('load',function(){end=Math.max(end,Date.now()+800)});(function f(){if(u)return;if(scrollY)scrollTo(0,0);if(Date.now()<end)requestAnimationFrame(f)})()})();</script>
+</body>
+</html>

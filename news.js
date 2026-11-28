@@ -51,6 +51,23 @@ window.NEWS = [
     linkLabel: "전체 글 읽기"
   },
   {
+    id: "claude-artifacts-install-as-app",
+    date: "2026-11-28",
+    category: "AI 도구",
+    title: "클로드 아티팩트를 맥·윈도우 앱으로 설치, 무료 포함 전 요금제 베타와 권한 정리",
+    summary: "앤트로픽이 11월 24일 클로드가 만든 아티팩트를 맥·윈도우 컴퓨터에 앱으로 설치하는 기능을 Free를 포함한 모든 요금제에 베타로 공개했습니다. 앱이 알림·파일 접근 같은 기능을 쓰려면 사용자가 하나씩 허용해야 합니다.",
+    body: [
+      "앤트로픽은 11월 24일(미국 시간) 클로드 아티팩트를 맥·윈도우 앱으로 설치하는 '앱으로 설치(Install as app)' 기능을 Free·Pro·Max·Ultra·Team·Enterprise 요금제에 베타로 공개했고, Claude for Mac·Windows 6.28899.0 버전 이상이 필요합니다.",
+      "아티팩트는 클로드가 만들어 주는 문서·대시보드·작은 대화형 도구 같은 결과물로, 설치한 앱은 자기 창과 아이콘으로 열리고 원래 아티팩트를 고치면 함께 바뀝니다.",
+      "전체 글에서는 쓸 수 있는 요금제와 필요한 버전, 고객센터에 적힌 설치·열기·삭제 순서, 다섯 가지 권한과 전체 접근 조건, Claude for Teachers·K-12 조직 제한을 포함한 현재 제한 사항을 정리했습니다."
+    ],
+    image: "img/claude-artifacts-install-as-app.webp",
+    imageAlt: "밝은 창가 책상 위 노트북 컴퓨터 화면에 글자 없는 작은 앱 창 세 개가 떠 있는 사진 위에 '클로드 아티팩트를 맥·윈도우 앱으로 설치' 제목과 '무료 포함 전 요금제 베타' 띠가 있고, 오른쪽에 Claude 앱 아이콘이 놓인 그림",
+    caption: "AI 생성 배경 이미지 · 오른쪽은 앱스토어의 Claude 앱 아이콘(Anthropic)",
+    link: "news/claude-artifacts-install-as-app.html",
+    linkLabel: "전체 글 읽기"
+  },
+  {
     id: "ebs-ai-esof-open",
     date: "2026-11-28",
     category: "AI 교육",
