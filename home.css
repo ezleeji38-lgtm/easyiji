@@ -132,7 +132,7 @@ html:has(dialog[open]){overflow:hidden}
 .music .eyebrow{color:var(--blue-m)}
 .albums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 20px}
 .album{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
-.lp{position:relative;width:min(190px,100%);aspect-ratio:1/1;border-radius:50%;box-shadow:0 12px 28px rgba(111,138,201,.28);display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+.lp{position:relative;width:min(190px,100%);aspect-ratio:1/1;border-radius:50%;box-shadow:0 12px 28px rgba(111,138,201,.28);display:flex;align-items:center;justify-content:center;margin-bottom:10px;overflow:hidden} /* overflow: 도는 판의 네모 상자가 화면 밖으로 삐져나가 휴대폰 화면이 옆으로 밀리던 것 막기 */
 .lp-disc{position:absolute;inset:0;border-radius:50%;background:conic-gradient(rgba(255,255,255,0) 0deg,rgba(255,255,255,.5) 40deg,rgba(255,255,255,0) 80deg,rgba(255,255,255,0) 180deg,rgba(255,255,255,.5) 220deg,rgba(255,255,255,0) 260deg),repeating-radial-gradient(circle,#9DB3E3 0 3px,#B4C6EC 3px 4px)}
 .lp-spin{animation:lpspin 16s linear infinite}
 @keyframes lpspin{to{transform:rotate(360deg)}}
@@ -258,7 +258,7 @@ html:has(dialog[open]){overflow:hidden}
   .nl-sub{grid-template-columns:1fr}.nl-row{grid-column:1;grid-row:auto;margin-top:12px}
 }
 @media (max-width:860px){
-  .hero{z-index:3}
+  .hero:has(.links.open){z-index:3} /* 메뉴를 열었을 때만 위로 — 평소에는 수업 찾기 상자 윗부분을 사진이 덮지 않게 */
   .menu{display:block}
   .links{display:none;position:absolute;top:84px;left:16px;right:16px;z-index:10;flex-direction:column;align-items:stretch;gap:4px;background:#fff;padding:14px;border-radius:22px;box-shadow:0 20px 40px rgba(31,42,77,.16)}
   .links.open{display:flex}
@@ -280,6 +280,7 @@ html:has(dialog[open]){overflow:hidden}
   .books{grid-template-columns:1fr}
   .nl-list{grid-template-columns:1fr}
   .credits{grid-template-columns:1fr}
+  .nl-fig figcaption{min-height:0} /* 한 줄로 쌓이면 카드끼리 줄 맞출 일이 없으니 빈칸 없애기 */
 }
 @media (max-width:560px){
   :root{--gut:16px}
@@ -309,3 +310,55 @@ html:has(dialog[open]){overflow:hidden}
 .faq>h2{font-size:38px;line-height:1.3}
 @media (max-width:860px){.faq>h2{font-size:32px}}
 @media (max-width:560px){.faq>h2{font-size:28px}}
+
+/* 휴대폰 가독성 (2026-12-06): 작은 글씨 키우기 · 줄 간격 넓히기 · 누르는 곳 키우기 · 제목 줄바꿈 고르게 */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+h1,h2,h3,h4,.lead,.quote{text-wrap:balance} /* 제목이 한 단어만 다음 줄로 떨어지지 않게 */
+p,li,summary,figcaption,.cv-col li small,.nl-item h3{text-wrap:pretty} /* 자료실 제목은 고르게 나누면 '·'가 줄 맨 앞에 오는 일이 있어 pretty로 */
+@media (max-width:560px){
+  body{line-height:1.7}
+  .hero-in{gap:28px}
+  .hero-lead{font-size:17px;line-height:1.75}
+  .arch{width:min(260px,70%)}
+  .finder label{font-size:14px}
+  .stats{gap:28px 16px}
+  .stats span{font-size:15px;line-height:1.5}
+  .lead{font-size:16px}
+  /* 여덟 갈래 수업 */
+  .prog{gap:14px}
+  .pcard{padding:22px;gap:8px}
+  .pcard h3{font-size:19px;line-height:1.45}
+  .pcard p{font-size:15px;line-height:1.7;padding-top:12px}
+  .pcta b{font-size:21px}
+  .pcta span{line-height:1.6}
+  /* 왜 이지 */
+  .steps{gap:14px}
+  .step-card h3{font-size:22px}
+  .step-card p{font-size:16px;line-height:1.75}
+  /* 음반·저서: 글씨와 듣기 단추를 손가락으로 누르기 좋게 */
+  .album h3{line-height:1.45}
+  .album>p{font-size:14px}
+  .lk a{font-size:13px;min-height:36px;padding:6px 12px}
+  .cr li b{font-size:16px}
+  .cr li span{font-size:14px}
+  .music-note{font-size:14px}
+  .books-intro p,.buy{font-size:15px}
+  /* 이력: 연도는 윗줄 파란 글씨, 내용은 아랫줄, 항목 사이는 가는 선 */
+  .cv-col li{font-size:16px;line-height:1.6;padding:14px 0;border-bottom:1px solid var(--line)}
+  .cv-col li:last-child{border-bottom:0}
+  .cv-col li b{display:block;font-size:14px;color:var(--blue);margin-bottom:2px;font-variant-numeric:tabular-nums}
+  .cv-col li .sep{display:none}
+  .cv-col li small{font-size:14px;margin-top:4px}
+  .cv-col h4{font-size:16px;margin-top:32px}
+  /* 자료실 카드 */
+  .nl-list{gap:18px}
+  .nl-fig figcaption{font-size:12.5px;padding:10px 20px 0}
+  .nl-item .nl-meta{padding:14px 20px 0}
+  .nl-item h3{font-size:17px;line-height:1.55;margin:6px 20px 22px}
+  .nl-sub>p:not([hidden]){font-size:16px}
+  .nl-agree,.inq .inq-agree{font-size:14px}
+  /* 자주 묻는 질문 + 문의 */
+  .faq summary{padding:8px 0;min-height:44px}
+  .faq details p{font-size:16px;line-height:1.75;padding-bottom:6px}
+  .inq label{font-size:15px}
+}
