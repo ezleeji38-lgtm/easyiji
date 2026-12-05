@@ -27,189 +27,109 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="home.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","url":"https://easyiji.netlify.app/","brand":{"@type":"Brand","name":"ezsy 이지","alternateName":["이지","ezsy","easy 이지"]},"name":"이지연","alternateName":["李智娟","Lee Jiyeon"],"jobTitle":"AI융합 예술교육가","description":"음악과 AI로 청소년의 목소리를 깨우는 AI융합 예술교육가이자 CCM 가수","workExample":[{"@type":"Book","name":"나의 행운 찾기","isbn":"9791142195082","datePublished":"2026-02-27","publisher":"작가와"},{"@type":"Book","name":"AI와 함께하는 여행 기록 설명서","isbn":"9791142195563","datePublished":"2026-03-04","publisher":"작가와"}],"knowsAbout":["AI융합교육","AI 음악 창작","보컬 교육","뮤지컬 교육","청소년 진로교육","CCM","찬양 인도"]}
 </script>
 </head>
 <body>
 
-<header class="top">
+<header class="hero" id="home">
   <nav class="wrap nav" aria-label="주 메뉴">
-    <a class="logo" href="#home" aria-label="ezsy 이지 홈"><b class="brand">ezsy<em>이지</em></b><span>by 이지연</span></a>
-    <button class="menu" id="menu" aria-label="메뉴 열기" aria-expanded="false" aria-controls="links"><i></i></button>
+    <a class="logo" href="#home" aria-label="ezsy 이지 홈">ezsy <em>이지</em></a>
+    <button class="menu" id="menu" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="links"><i></i></button>
     <div class="links" id="links">
       <a href="#programs">프로그램</a>
       <a href="#why">왜 이지</a>
-      <a href="#music">음반·음원</a>
-      <a href="#books">저서</a>
+      <a href="#music">음반·저서</a>
       <a href="#career">이력</a>
       <a href="#news">자료실</a>
-      <a class="btn sm" href="#collab">강의 문의</a>
+      <a class="nav-cta" href="#collab">강의 문의</a>
     </div>
   </nav>
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <p class="kicker">한국AI융합연구원 AI연구원 · AI 강사 이지연</p>
+      <h1>어려운 AI를 쉽게</h1>
+      <p class="hero-lead">문서와 교육 자료, 그림동화와 전자책, 음악과 영상, 이미지, 웹사이트, 블로그까지. 생성형 AI로 직접 만들어 보는 수업을 학교와 기관의 대상과 시간에 맞춰 설계합니다.</p>
+      <div class="cta">
+        <a class="pill pill-navy" href="#collab">강의 문의하기</a>
+        <a class="pill pill-line" href="#programs">프로그램 보기</a>
+      </div>
+    </div>
+    <div class="arch">
+      <picture>
+        <source srcset="img/hero-ai.webp" type="image/webp">
+        <img src="img/hero-ai.jpg" alt="이지연 프로필 사진" width="790" height="1076" fetchpriority="high">
+      </picture>
+    </div>
+  </div>
 </header>
 
 <main>
-<section class="hero" id="home">
-  <div class="wrap hero-in">
-    <div>
-      <p class="kicker">AI융합 예술교육가 이지연의 교육 브랜드</p>
-      <h1>어려운 것을 <span class="hl">쉽게</span><br>나답게</h1>
-      <p class="lead">생성형 AI, AI 음악, AI와 책 만들기, 보컬·뮤지컬, 캘리그라피 수업을 학교와 기관의 대상과 시간에 맞춰 설계합니다.</p>
-      <div class="cta">
-        <a class="btn" href="#collab">강의 문의하기</a>
-        <a class="btn ghost" href="#programs">프로그램 보기</a>
-      </div>
-    </div>
-    <div class="lp" aria-hidden="true">
-      <div class="tt-base"><span class="tt-led"></span><span class="tt-speed"><b>33</b>45</span></div>
-      <div class="lp-rec">
-        <div class="lp-platter"></div>
-        <div class="lp-disc">
-          <div class="lp-label"><svg viewBox="0 0 100 100"><defs><path id="lpc" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/></defs><text><textPath href="#lpc" textLength="232" lengthAdjust="spacing">ezsy 이지 · 어려운 것을 쉽게, 나답게 · </textPath></text></svg></div>
-        </div>
-        <div class="lp-sheen"></div>
-        <div class="lp-center">ezsy<br>이지</div>
-      </div>
-      <svg class="tt-arm" viewBox="0 0 100 90" preserveAspectRatio="none">
-        <defs>
-          <linearGradient id="armMetal" x1="0" x2="1"><stop offset="0" stop-color="#8E9AB2"/><stop offset=".45" stop-color="#F4F6FA"/><stop offset="1" stop-color="#9AA6BD"/></linearGradient>
-          <radialGradient id="pivotMetal" cx=".38" cy=".35" r=".75"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#C9D1E0"/><stop offset="1" stop-color="#8794AD"/></radialGradient>
-          <linearGradient id="weight" x1="0" x2="1"><stop offset="0" stop-color="#1A2747"/><stop offset=".5" stop-color="#3A4A70"/><stop offset="1" stop-color="#141E38"/></linearGradient>
-          <filter id="armShadow" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="1.2" dy="1.8" stdDeviation="1.1" flood-color="#0F1E3D" flood-opacity=".28"/></filter>
-        </defs>
-        <circle cx="88" cy="15" r="8.2" fill="#E3E8F0" stroke="#CBD3E1" stroke-width=".4"/>
-        <g transform="translate(88 15) rotate(21)" filter="url(#armShadow)">
-          <rect x="-3.3" y="-12.5" width="6.6" height="7" rx="1.4" fill="url(#weight)"/>
-          <rect x="-.75" y="-6" width="1.5" height="6" fill="url(#armMetal)"/>
-          <path d="M0 0 L0 46 Q0 49 -1.6 51.5 L-3.4 54.5" fill="none" stroke="url(#armMetal)" stroke-width="1.5" stroke-linecap="round"/>
-          <g transform="translate(-3.6 55) rotate(28)">
-            <rect x="-2.6" y="-1.2" width="5.2" height="7.4" rx=".9" fill="#1D4ED8"/>
-            <rect x="-1.6" y="5.6" width="3.2" height="2" rx=".5" fill="#0F1E3D"/>
-            <rect x="2.2" y=".6" width="3.4" height=".9" rx=".45" fill="#AEB8CC"/>
-          </g>
-          <circle r="4.6" fill="url(#pivotMetal)" stroke="#8794AD" stroke-width=".3"/>
-          <circle r="1.6" fill="#0F1E3D"/>
-        </g>
-        <rect x="93.2" y="30" width="1.6" height="15" rx=".8" fill="#D3DAE6"/>
-        <circle cx="94" cy="33" r="1.5" fill="#fff" stroke="#AEB8CC" stroke-width=".3"/>
-      </svg>
-      <div class="lp-notes"><span class="note" style="--a:-50deg;--d:0s">♪</span><span class="note" style="--a:-5deg;--d:-2.4s">♫</span><span class="note" style="--a:40deg;--d:-1.2s">♬</span><span class="note" style="--a:85deg;--d:-3.0s">♪</span><span class="note" style="--a:130deg;--d:-0.6s">♫</span><span class="note" style="--a:175deg;--d:-1.8s">♪</span><span class="note" style="--a:220deg;--d:-2.7s">♬</span><span class="note" style="--a:265deg;--d:-0.9s">♫</span><span class="note" style="--a:310deg;--d:-2.1s">♪</span></div>
-    </div>
+<div class="wrap finder-wrap">
+  <div class="card finder" role="search" aria-label="수업 찾기">
+    <label>대상
+      <select id="f-who"><option>누구나 (전 연령)</option><option>초등</option><option>중등</option><option>고등</option><option>대학생·청년</option><option>성인·중장년</option><option>교사·학부모 연수</option></select></label>
+    <label>수업 형태
+      <select id="f-type"><option>특강</option><option>동아리</option><option>늘봄</option><option>교과 연계 수업</option><option>연수</option></select></label>
+    <label>관심 분야
+      <select id="f-topic"><option value="p-01">AI 문서·교육 자료</option><option value="p-02">AI 그림동화·전자책</option><option value="p-03">AI 음악·미디어</option><option value="p-04">AI 이미지·디자인</option><option value="p-05">AI 영상</option><option value="p-06">웹사이트 기획·구축</option><option value="p-07">웹 개발·배포</option><option value="p-08">블로그 글쓰기</option></select></label>
+    <a class="pill pill-navy" id="f-go" href="#programs">맞는 수업 찾기</a>
   </div>
-  <div class="wrap profile-band">
-    <div class="stats" aria-label="주요 활동 수치">
-    <div><b>2020년~</b><span>중학교 보컬동아리 지도</span></div>
-    <div><b>7개</b><span>운영 · 기획 중인 수업 갈래</span></div>
-    <div><b>2권</b><span>AI와 함께 펴낸 전자책</span></div>
-    <div><b>80여 장</b><span>코러스 · 피처링 참여 음반</span></div>
+</div>
+
+<section class="wrap stats" aria-label="주요 활동 수치">
+  <div><b>2020년~</b><span>중학교 보컬동아리 지도</span></div>
+  <div><b>8개</b><span>운영·기획 중인 수업 갈래</span></div>
+  <div><b>2권</b><span>AI와 함께 펴낸 전자책</span></div>
+  <div><b>80여 장</b><span>코러스·피처링 참여 음반</span></div>
+</section>
+
+<section class="wrap programs" id="programs">
+  <div class="sec-head center">
+    <p class="eyebrow">PROGRAMS</p>
+    <h2>ezsy 이지의 여덟 갈래 수업</h2>
+    <p class="lead">대상과 시간에 맞춰 한 차시 특강부터 한 학기 과정까지 설계합니다.</p>
+  </div>
+  <div class="prog">
+    <article class="card pcard" id="p-01"><span class="num">01</span><h3>생성형 AI 기반 문서 작성 및 교육 자료 개발</h3><p>문서 초안부터 수업 자료까지, 생성형 AI로 쓰고 다듬는 법을 익힙니다.</p></article>
+    <article class="card pcard" id="p-02"><span class="num">02</span><h3>AI 활용 그림동화·전자책 기획 및 제작</h3><p>기획부터 글·그림·표지까지 한 권의 책을 완성합니다.</p></article>
+    <article class="card pcard" id="p-03"><span class="num">03</span><h3>AI 음악·미디어 콘텐츠 제작</h3><p>가사와 노래 시안을 만들고 미디어 콘텐츠로 엮습니다.</p></article>
+    <article class="card pcard" id="p-04"><span class="num">04</span><h3>AI 이미지 생성 및 시각 자료 디자인</h3><p>AI로 이미지를 만들고 보기 좋은 시각 자료로 디자인합니다.</p></article>
+    <article class="card pcard" id="p-05"><span class="num">05</span><h3>AI 영상 생성 및 편집</h3><p>AI로 영상을 만들고 자막과 편집까지 마무리합니다.</p></article>
+    <article class="card pcard" id="p-06"><span class="num">06</span><h3>웹사이트 기획 및 구축</h3><p>목적에 맞는 웹사이트를 기획하고 직접 만들어 봅니다.</p></article>
+    <article class="card pcard" id="p-07"><span class="num">07</span><h3>웹 개발 및 배포</h3><p>만든 웹페이지를 실제 주소로 배포하는 과정을 다룹니다.</p></article>
+    <article class="card pcard" id="p-08"><span class="num">08</span><h3>블로그 콘텐츠 기획 및 글쓰기</h3><p>검색되는 블로그 글을 기획하고 쓰는 법을 익힙니다.</p></article>
+    <a class="pcta" href="#collab"><b>맞춤 수업이 필요하신가요?</b><span>대상·시간·주제를 알려 주시면 함께 설계합니다 →</span></a>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap why-in">
+    <div class="sec-head">
+      <p class="eyebrow">WHY EZSY</p>
+      <h2>직접 만들어 본 사람이 쉽게 가르칩니다</h2>
     </div>
-    <div class="factsheet" aria-label="강사 정보 요약">
-      <div class="fs-head"><b>강사 정보</b><a class="fs-link" href="#career">전체 이력 보기</a></div>
-      <dl>
-        <dt>강사</dt><dd>이지연, AI융합 예술교육가</dd>
-        <dt>소속</dt><dd>한국AI융합연구원 AI연구원</dd>
-        <dt>대상</dt><dd>초등 · 중등 · 고등, 교사 · 학부모 연수</dd>
-        <dt>형태</dt><dd>교과 연계 수업, 동아리, 늘봄, 특강, 연수</dd>
-        <dt>출강</dt><dd>안산 · 안양 지역 초 · 중학교 (2020년~)</dd>
-        <dt>학력</dt><dd>목회학석사(M.Div.), 경영학 박사과정 재학</dd>
-      </dl>
+    <div class="steps">
+      <article class="step-card"><p class="n">1 · 질문</p><h3>“나는 무엇을 좋아할까?”</h3><p>AI에게 무엇을 물을지보다, 내가 무엇을 만들고 싶은지에서 수업을 엽니다.</p></article>
+      <article class="step-card"><p class="n">2 · 표현</p><h3>“내 이야기를 어떻게 전할까?”</h3><p>문서·그림·음악·영상·웹페이지로, AI와 함께 생각을 결과물로 옮깁니다.</p></article>
+      <article class="step-card"><p class="n">3 · 연결</p><h3>“이 경험은 내 내일과 어떻게 이어질까?”</h3><p>만들어 본 경험을 공부와 일, 진로에 바로 쓰는 힘으로 잇습니다.</p></article>
+    </div>
+    <div class="why-foot">
+      <blockquote class="quote">“어려운 것을 쉽게, 그러나 결과는 나답게.”<cite>이지연, ezsy 이지</cite></blockquote>
+      <button class="studio-go" id="studio-open" type="button" aria-haspopup="dialog" aria-controls="studio"><small>3문항 · 1분</small><b>나의 가능성 발견 스튜디오 →</b></button>
     </div>
   </div>
 </section>
 
-<section class="section" id="programs">
-  <div class="wrap">
-    <div class="head">
-      <h2>ezsy 이지의<br>일곱 갈래 수업</h2>
-      <p>학교 · 늘봄 · 동아리 · 기관 연수의 대상과 시간에 맞춰 구성합니다. 모든 AI 수업은 이용 연령 기준과 개인정보 보호를 지키며 진행합니다.</p>
-    </div>
-    <div class="prog prog3">
-      <article class="pcard" id="p-ai">
-        <span class="pk">이지 AI</span>
-        <h3>생성형 AI 첫걸음</h3>
-        <p>AI가 어떻게 답을 만드는지, 무엇을 넣지 말아야 하는지, 어떻게 물어야 하는지를 직접 해 보며 익힙니다.</p>
-        <div class="tag"><span>초등 고학년~고등</span><span>교사 · 학부모 연수</span></div>
-        <ol class="flow"><li>AI 사용 약속</li><li>질문 잘하는 법</li><li>AI가 틀리는 순간</li></ol>
-      </article>
-      <article class="pcard" id="p-music">
-        <span class="pk">이지 AI 음악</span>
-        <h3>AI로 나만의 노래 만들기</h3>
-        <p>나를 표현하는 단어로 가사를 쓰고 AI로 노래 시안을 만듭니다. AI가 만든 부분과 내가 고친 부분을 말하는 시간이 핵심입니다.</p>
-        <div class="tag"><span>초등 고학년~고등</span><span>2차시 특강 운영</span></div>
-        <ol class="flow"><li>나를 표현하는 단어</li><li>AI와 가사 다듬기</li><li>음악 생성 · 발표</li></ol>
-      </article>
-      <article class="pcard" id="p-book">
-        <span class="pk">이지 AI 북</span>
-        <h3>AI와 함께 책 만들기</h3>
-        <p>그림동화와 기록 전자책을 실제로 펴낸 경험을 바탕으로, 학생이 기획부터 글 · 그림 · 표지까지 한 권의 책을 완성하도록 설계 중입니다.</p>
-        <div class="tag"><span class="plan">기획 중</span><span>초등 고학년~고등</span></div>
-        <ol class="flow"><li>이야기 기획</li><li>글과 AI 그림</li><li>표지 · 출간</li></ol>
-      </article>
-      <article class="pcard" id="p-vocal">
-        <span class="pk">이지 보컬</span>
-        <h3>보컬 · 뮤지컬</h3>
-        <p>발성과 표현을 넘어, 무대에서 자기 생각을 전하는 자신감을 기릅니다. 2020년부터 중학교 보컬동아리를 지도하고 있습니다.</p>
-        <div class="tag"><span>중 · 고등 동아리</span><span>2020년~ 운영</span></div>
-      </article>
-      <article class="pcard" id="p-kids">
-        <span class="pk">이지 키즈</span>
-        <h3>음악놀이 예술융합</h3>
-        <p>노래와 칼림바, 붐웨커, 컵타, 리코더, 오카리나, 우쿨렐레, 핸드벨·톤차임을 미술과 함께 놀이로 엮습니다. 소리를 몸으로 느끼는 첫 경험을 설계합니다.</p>
-        <div class="tag"><span>초등 1~2학년</span><span>늘봄 운영</span></div>
-      </article>
-      <article class="pcard" id="p-move">
-        <span class="pk">이지 무브</span>
-        <h3>음악 체육놀이</h3>
-        <p>풍선, 후프, 볼링, 펌프, 댄스, 탁구를 음악과 전래놀이로 엮습니다. 박자에 맞춰 달리고 뛰며 몸을 쓰는 즐거움을 기릅니다.</p>
-        <div class="tag"><span class="plan">기획 중</span><span>초등</span><span>늘봄 · 방과후</span></div>
-      </article>
-      <article class="pcard" id="p-calli">
-        <span class="pk">이지 캘리</span>
-        <h3>캘리그라피</h3>
-        <p>손글씨로 마음을 담는 법을 배웁니다. 2022년 경기꿈의학교 「이지(ezsy) 캘리그라피」를 직접 기획 · 운영했습니다.</p>
-        <div class="tag"><span>초등~성인</span><span>동아리 · 진로체험</span></div>
-      </article>
-      <a class="pcard pcta" href="#collab">
-        <h3>찾는 수업이 없나요?</h3>
-        <p>대상과 차시, 목표를 알려 주시면 일곱 갈래를 엮어 맞춤 수업으로 설계합니다.</p>
-        <span class="pcta-go">맞춤 수업 문의하기</span>
-      </a>
-    </div>
-    <div class="prog-note"><b>한 학기 과정으로 엮을 수도 있습니다.</b> 예: 이지 AI → 이지 AI 음악 → 앨범 아트워크 → 나만의 음반 완성 (14차시 과정, 기획 중)</div>
-  </div>
-</section>
-
-<section class="section why" id="why">
-  <div class="wrap">
-    <div class="head">
-      <h2>직접 만들어 본 사람이<br>쉽게 가르칩니다</h2>
-      <p>ezsy 이지의 '쉽게'는 결과를 대신 만들어 준다는 뜻이 아닙니다. 노래와 책을 실제로 내놓아 본 경험으로, 학생이 스스로 만들 수 있게 길을 줄여 준다는 뜻입니다.</p>
-    </div>
-    <div class="proof">
-      <div><b>7년째</b><span>중학교 보컬동아리 지도</span></div>
-      <div><b>2권</b><span>AI와 함께 펴낸 전자책</span></div>
-      <div><b>음반 참여</b><span>정규 · 싱글 · 피처링 · 음악감독</span></div>
-      <div><b>AI 연구원</b><span>경영학 박사과정 재학</span></div>
-    </div>
-    <div class="grid3">
-      <article class="card"><span class="n">질문</span><h3>"나는 무엇을 좋아할까?"</h3><p>답을 주기보다 묻습니다. 좋아하는 말과 감정에서 수업이 시작됩니다.</p></article>
-      <article class="card"><span class="n">표현</span><h3>"내 이야기를 어떻게 전할까?"</h3><p>가사, 노래, 글, 그림으로 생각을 작품으로 옮깁니다. AI는 그 과정의 도구입니다.</p></article>
-      <article class="card"><span class="n">연결</span><h3>"이 경험은 내 내일과 어떻게 이어질까?"</h3><p>창작의 경험을 자기이해와 진로 탐색, 협력과 성찰로 잇습니다.</p></article>
-    </div>
-    <blockquote class="quote"><p>어려운 것을 쉽게, 그러나 결과는 나답게.<br>그것이 ezsy 이지가 수업을 만드는 방식입니다.</p><cite>이지연, ezsy 이지</cite></blockquote>
-  </div>
-</section>
-
-<section class="section studio" id="studio">
-  <div class="wrap studio-in">
-    <div class="head" style="margin:0">
-      <h2>나의 가능성<br>발견 스튜디오</h2>
-      <p>세 가지 질문에 답해 보세요. 지금 시도해 볼 만한 작은 창작 활동을 제안합니다.</p>
-      <p class="fine" style="margin-top:18px">심리검사나 적성검사가 아닙니다. 개인정보를 묻지 않으며, 선택한 내용은 어디에도 전송되지 않습니다.</p>
-    </div>
+<dialog class="dlg" id="studio" aria-labelledby="studio-title">
+  <div class="dlg-in">
+    <button class="dlg-x" id="studio-close" type="button" aria-label="닫기">×</button>
+    <p class="eyebrow">3문항 · 1분</p>
+    <h2 id="studio-title">나의 가능성 발견 스튜디오</h2>
+    <p class="dlg-lead">세 가지 질문에 답해 보세요. 지금 시도해 볼 만한 작은 창작 활동을 제안합니다.</p>
     <div class="box">
       <div class="step" id="step">질문 1 / 3</div>
       <div class="bar"><i id="bar" style="width:33%"></i></div>
@@ -221,63 +141,28 @@
       </div>
       <div class="result" id="result" aria-live="polite"></div>
     </div>
+    <p class="fine">심리검사나 적성검사가 아닙니다. 개인정보를 묻지 않으며, 선택한 내용은 어디에도 전송되지 않습니다.</p>
   </div>
-</section>
+</dialog>
 
-<section class="section music" id="music">
-  <div class="wrap">
-    <div class="head">
-      <h2>무대에서, 음반에서<br>불러 온 노래들</h2>
-      <p>교실에서 가르치는 목소리는 2002년부터 이어 온 무대와 녹음실에서 다듬어졌습니다. CCM 그룹 마르지 않는 샘의 정규 음반, 듀엣 싱글, 피처링과 컴필레이션, 그리고 어린이·청소년 찬양 음반의 음악감독과 보컬디렉터로 함께한 작품입니다.</p>
-    </div>
-    <div class="albums">
-      <article class="al">
-        <div class="sleeve s-a"><span class="s-yr">2002</span><span class="s-who">마르지 않는 샘 · 3집</span><span class="s-tt">야베스의<br>기도</span><i class="s-ring"></i></div>
-        <span class="role">마르지 않는 샘 3집</span>
-        <h3>야베스의 기도</h3>
-        <p>CCM 그룹 '마르지 않는 샘'의 세 번째 정규 음반에 참여했습니다.</p>
-        <div class="lk"><a class="yt" href="https://youtu.be/WLqgz4wTeE0" target="_blank" rel="noopener">전곡 바로 듣기</a><a href="https://music.bugs.co.kr/album/7000398" target="_blank" rel="noopener">벅스</a></div>
-      </article>
-      <article class="al">
-        <div class="sleeve s-b"><span class="s-yr">2005</span><span class="s-who">마르지 않는 샘 · 4집</span><span class="s-tt">약속의 땅을<br>향하여</span><i class="s-ring"></i></div>
-        <span class="role">마르지 않는 샘 4집</span>
-        <h3>약속의 땅을 향하여</h3>
-        <p>네 번째 정규 음반에 참여했습니다.</p>
-        <div class="lk"><a class="yt" href="https://youtu.be/16EyxcL0f8I" target="_blank" rel="noopener">전곡 바로 듣기</a><a href="https://music.bugs.co.kr/album/8014254" target="_blank" rel="noopener">벅스</a></div>
-      </article>
-      <article class="al">
-        <div class="sleeve s-f"><span class="s-yr">2009</span><span class="s-who">하준 · 게스트 보컬 이지연</span><span class="s-tt">나의 사랑하는<br>어여쁜 자야</span><i class="s-ring"></i></div>
-        <span class="role">하준 1집 「New Life」 · 5번 곡</span>
-        <h3>나의 사랑하는 어여쁜 자야</h3>
-        <p>2009년 발매된 하준 1집 「New Life」의 5번 곡에 게스트 보컬로 참여했습니다.</p>
-        <div class="lk"><a class="yt" href="https://youtu.be/fqRBmbD9Mf4" target="_blank" rel="noopener">전곡 바로 듣기</a><a href="https://music.bugs.co.kr/track/1788600" target="_blank" rel="noopener">벅스</a></div>
-      </article>
-      <article class="al">
-        <div class="sleeve s-c"><span class="s-yr">2018</span><span class="s-who">하준 & 이지연</span><span class="s-tt">하나님<br>기뻐하심으로</span><i class="s-ring"></i></div>
-        <span class="role">디지털 싱글 · 하준 &amp; 이지연</span>
-        <h3>웨딩송 「하나님 기뻐하심으로」</h3>
-        <p>결혼을 축복하는 마음을 담아 함께 부른 웨딩송입니다.</p>
-        <div class="lk"><a class="yt" href="https://youtu.be/IMKa63N3qfg" target="_blank" rel="noopener">바로 듣기</a><a href="https://www.maniadb.com/album/893516" target="_blank" rel="noopener">음반 정보</a></div>
-      </article>
-      <article class="al">
-        <div class="sleeve s-d"><span class="s-yr">2022</span><span class="s-who">이호석 & 이지연</span><span class="s-tt">Merry<br>Christmas<br>To You</span><i class="s-ring"></i></div>
-        <span class="role">디지털 싱글 · 이호석 &amp; 이지연</span>
-        <h3>Merry Christmas To You</h3>
-        <p>성탄의 기쁨을 두 사람의 목소리로 전한 캐럴입니다. 이 곡으로 신한대학교 제3회 캐롤 콘테스트에서 보컬상을 받았습니다.</p>
-        <div class="lk"><a class="yt" href="https://youtu.be/DDFBGRxNjaY" target="_blank" rel="noopener">바로 듣기</a><a href="https://music.bugs.co.kr/track/32737402" target="_blank" rel="noopener">벅스</a><a href="https://ccmhub.com/album/39472" target="_blank" rel="noopener">보도자료</a></div>
-      </article>
-      <article class="al">
-        <div class="sleeve s-e"><span class="s-yr">2025</span><span class="s-who">오하루 · 보컬 이지연</span><span class="s-tt">너는<br>별이야</span><i class="s-ring"></i></div>
-        <span class="role">싱글 · 오하루 · 보컬 참여</span>
-        <h3>너는 별이야</h3>
-        <p>오하루가 작사·작곡·편곡한 곡에 보컬로 참여했습니다. 별에 빗대어 사람의 존재 가치를 노래합니다.</p>
-        <div class="lk"><a class="yt" href="https://youtu.be/ycKPTGjtTIo" target="_blank" rel="noopener">바로 듣기</a><a href="https://music.bugs.co.kr/album/20713679" target="_blank" rel="noopener">벅스</a><a href="https://ccmhub.com/album/43569" target="_blank" rel="noopener">보도자료</a></div>
-      </article>
-    </div>
-
+<section class="wrap music" id="music">
+  <div class="sec-head">
+    <p class="eyebrow">MUSIC &amp; BOOKS</p>
+    <h2>무대에서, 음반에서 불러 온 노래들</h2>
+  </div>
+  <div class="albums">
+    <article class="album"><div class="lp" aria-hidden="true"><div class="lp-disc lp-spin"></div><div class="lp-label" style="--lb:#DCEBFA"><i></i><b>2002</b></div></div><h3>야베스의 기도</h3><p><span class="sr">2002년 · </span>마르지 않는 샘 3집</p><div class="lk"><a class="yt" href="https://youtu.be/WLqgz4wTeE0" target="_blank" rel="noopener">전곡 바로 듣기</a><a href="https://music.bugs.co.kr/album/7000398" target="_blank" rel="noopener">벅스</a></div></article>
+    <article class="album"><div class="lp" aria-hidden="true"><div class="lp-disc lp-spin"></div><div class="lp-label" style="--lb:#FBEDE6"><i></i><b>2005</b></div></div><h3>약속의 땅을 향하여</h3><p><span class="sr">2005년 · </span>마르지 않는 샘 4집</p><div class="lk"><a class="yt" href="https://youtu.be/16EyxcL0f8I" target="_blank" rel="noopener">전곡 바로 듣기</a><a href="https://music.bugs.co.kr/album/8014254" target="_blank" rel="noopener">벅스</a></div></article>
+    <article class="album"><div class="lp" aria-hidden="true"><div class="lp-disc lp-spin"></div><div class="lp-label" style="--lb:#FFE9A8"><i></i><b>2009</b></div></div><h3>나의 사랑하는 어여쁜 자야</h3><p><span class="sr">2009년 · </span>하준 1집 · 게스트 보컬</p><div class="lk"><a class="yt" href="https://youtu.be/fqRBmbD9Mf4" target="_blank" rel="noopener">전곡 바로 듣기</a><a href="https://music.bugs.co.kr/track/1788600" target="_blank" rel="noopener">벅스</a></div></article>
+    <article class="album"><div class="lp" aria-hidden="true"><div class="lp-disc lp-spin"></div><div class="lp-label" style="--lb:#DCEBFA"><i></i><b>2018</b></div></div><h3>하나님 기뻐하심으로</h3><p><span class="sr">2018년 · </span>웨딩송 · 하준 &amp; 이지연</p><div class="lk"><a class="yt" href="https://youtu.be/IMKa63N3qfg" target="_blank" rel="noopener">바로 듣기</a><a href="https://www.maniadb.com/album/893516" target="_blank" rel="noopener">음반 정보</a></div></article>
+    <article class="album"><div class="lp" aria-hidden="true"><div class="lp-disc lp-spin"></div><div class="lp-label" style="--lb:#FBEDE6"><i></i><b>2022</b></div></div><h3>Merry Christmas To You</h3><p><span class="sr">2022년 · </span>이호석 &amp; 이지연</p><div class="lk"><a class="yt" href="https://youtu.be/DDFBGRxNjaY" target="_blank" rel="noopener">바로 듣기</a><a href="https://music.bugs.co.kr/track/32737402" target="_blank" rel="noopener">벅스</a><a href="https://ccmhub.com/album/39472" target="_blank" rel="noopener">보도자료</a></div></article>
+    <article class="album"><div class="lp" aria-hidden="true"><div class="lp-disc lp-spin"></div><div class="lp-label" style="--lb:#FFE9A8"><i></i><b>2025</b></div></div><h3>너는 별이야</h3><p><span class="sr">2025년 · </span>오하루 싱글 · 보컬 참여</p><div class="lk"><a class="yt" href="https://youtu.be/ycKPTGjtTIo" target="_blank" rel="noopener">바로 듣기</a><a href="https://music.bugs.co.kr/album/20713679" target="_blank" rel="noopener">벅스</a><a href="https://ccmhub.com/album/43569" target="_blank" rel="noopener">보도자료</a></div></article>
+  </div>
+  <details class="disco">
+    <summary>참여 음반 전체 보기 <small>정규 · 듀엣 · 언론 · 컴필레이션 · 피처링 · 음악감독</small></summary>
     <div class="credits">
       <div class="cr">
-        <h3>마르지 않는 샘 정규 음반<small>CCM 그룹 멤버로 부른 정규 음반</small></h3>
+        <h4>마르지 않는 샘 정규 음반<small>CCM 그룹 멤버로 부른 정규 음반</small></h4>
         <ul>
           <li><b>3집 「야베스의 기도」</b><span>2002 · 정규</span><div class="lk"><a class="yt" href="https://youtu.be/WLqgz4wTeE0" target="_blank" rel="noopener">전곡 듣기</a><a href="https://music.bugs.co.kr/album/7000398" target="_blank" rel="noopener">벅스</a></div></li>
           <li><b>4집 「약속의 땅을 향하여」</b><span>2005 · 정규 · 씨씨엠허브</span><div class="lk"><a class="yt" href="https://youtu.be/16EyxcL0f8I" target="_blank" rel="noopener">전곡 듣기</a><a href="https://music.bugs.co.kr/album/8014254" target="_blank" rel="noopener">벅스</a><a href="https://www.christiantoday.co.kr/news/133085" target="_blank" rel="noopener">기사</a></div></li>
@@ -285,7 +170,7 @@
         </ul>
       </div>
       <div class="cr">
-        <h3>듀엣 · 함께 부른 곡<small>하준(이호석) &amp; 이지연</small></h3>
+        <h4>듀엣 · 함께 부른 곡<small>하준(이호석) &amp; 이지연</small></h4>
         <ul>
           <li><b>웨딩송 「하나님 기뻐하심으로」</b><span>2018 · 하준 &amp; 이지연 · 씨씨엠허브</span><div class="lk"><a class="yt" href="https://youtu.be/IMKa63N3qfg" target="_blank" rel="noopener">바로 듣기</a><a href="https://www.maniadb.com/album/893516" target="_blank" rel="noopener">음반 정보</a></div></li>
           <li><b>Merry Christmas To You</b><span>2022 · 이호석 &amp; 이지연 · 신한대학교 제3회 캐롤 콘테스트 보컬상</span><div class="lk"><a class="yt" href="https://youtu.be/DDFBGRxNjaY" target="_blank" rel="noopener">바로 듣기</a><a href="https://music.bugs.co.kr/track/32737402" target="_blank" rel="noopener">벅스</a><a href="https://ccmhub.com/album/39472" target="_blank" rel="noopener">보도자료</a></div></li>
@@ -293,14 +178,14 @@
         </ul>
       </div>
       <div class="cr">
-        <h3>언론 소개<small>기사와 보도자료</small></h3>
+        <h4>언론 소개<small>기사와 보도자료</small></h4>
         <ul>
           <li><b>크리스천투데이</b><span>마르지 않는 샘 관련 기사</span><div class="lk"><a href="https://www.christiantoday.co.kr/news/133085" target="_blank" rel="noopener">기사 보기</a></div></li>
           <li><b>CCM허브 보도자료</b><span>Merry Christmas To You · 너는 별이야 · 그리운 날엔</span><div class="lk"><a href="https://ccmhub.com/album/39472" target="_blank" rel="noopener">Merry Christmas To You</a><a href="https://ccmhub.com/album/43569" target="_blank" rel="noopener">너는 별이야</a><a href="https://ccmhub.com/album/43951" target="_blank" rel="noopener">그리운 날엔</a></div></li>
         </ul>
       </div>
       <div class="cr">
-        <h3>컴필레이션 · 참여 음반<small>마르지 않는 샘 · 이지연 참여</small></h3>
+        <h4>컴필레이션 · 참여 음반<small>마르지 않는 샘 · 이지연 참여</small></h4>
         <ul>
           <li><b>Camp Vol.1 「위대하신 주」</b><span>2007 · 1번 「위대하신 주」 · 2번 「오직 예수」 · 11번 「나로부터 시작되리」</span><div class="lk"><a href="https://music.bugs.co.kr/album/9500644" target="_blank" rel="noopener">벅스</a></div></li>
           <li><b>리바이벌 2007 트리니티 찬송가</b><span>2006 · 5번 「기뻐하며 경배하세」</span><div class="lk"><a href="https://music.bugs.co.kr/album/8016993" target="_blank" rel="noopener">벅스</a></div></li>
@@ -314,7 +199,7 @@
         </ul>
       </div>
       <div class="cr">
-        <h3>피처링<small>다른 아티스트의 음반에 목소리로 함께</small></h3>
+        <h4>피처링<small>다른 아티스트의 음반에 목소리로 함께</small></h4>
         <ul>
           <li><b>오하루 「그리운 날엔」</b><span>2025 · 싱글 · 발라드</span><div class="lk"><a class="yt" href="https://youtu.be/fgj59o41Y-s" target="_blank" rel="noopener">바로 듣기</a><a href="https://music.bugs.co.kr/track/33538719" target="_blank" rel="noopener">벅스</a><a href="https://ccmhub.com/album/43951" target="_blank" rel="noopener">보도자료</a></div></li>
           <li><b>오하루 「너는 별이야」</b><span>2025 · 싱글 · 발라드</span><div class="lk"><a class="yt" href="https://youtu.be/ycKPTGjtTIo" target="_blank" rel="noopener">바로 듣기</a><a href="https://music.bugs.co.kr/album/20713679" target="_blank" rel="noopener">벅스</a><a href="https://ccmhub.com/album/43569" target="_blank" rel="noopener">보도자료</a></div></li>
@@ -327,7 +212,7 @@
         </ul>
       </div>
       <div class="cr">
-        <h3>음악감독 · 보컬디렉터<small>어린이·청소년 찬양 음반</small></h3>
+        <h4>음악감독 · 보컬디렉터<small>어린이·청소년 찬양 음반</small></h4>
         <ul>
           <li><b>2020 VBS 「Great Leader」</b><span>2020 · 사단법인 꿈이 있는 미래 · 보컬디렉터</span><div class="lk"><a class="yt" href="https://www.youtube.com/playlist?list=PLqJa6lIUwmiZsOkkui4loSF7bagpRWT7B" target="_blank" rel="noopener">재생목록</a></div></li>
           <li><b>Serving Story 2 · Yo! Song 12집</b><span>사단법인 꿈이 있는 미래 · 보컬디렉터</span><div class="lk"><a class="yt" href="https://www.youtube.com/watch?v=L7qKBTuq_xk" target="_blank" rel="noopener">바로 듣기</a></div></li>
@@ -339,130 +224,72 @@
       </div>
     </div>
     <p class="music-note">위에 정리한 음반 외에도 여러 음반에 코러스와 피처링으로 참여했으며, 공연기획·연출과 음반 재킷 캘리그라피 작업을 함께해 왔습니다. 트랙 번호와 발매 연도는 각 음원 사이트의 음반 정보를 기준으로 했습니다.</p>
+  </details>
+  <div class="books" id="books">
+    <div class="books-intro"><h3>글로 건네는 또 하나의 목소리</h3><p>AI와 함께 펴낸 전자책 두 권 · 작가와</p></div>
+    <article class="card book"><img src="img/book-luck.jpg" alt="「나의 행운 찾기」 표지. 노을빛 하늘을 배경으로 네잎클로버를 든 손" loading="lazy" width="754" height="1204"><div class="book-meta"><small>어른을 위한 동화 · 2026.2</small><h4>「나의 행운 찾기」</h4><p class="buy"><a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012648228" target="_blank" rel="noopener">교보문고</a> · <a href="https://www.yes24.com/product/goods/181001526" target="_blank" rel="noopener">예스24</a></p></div></article>
+    <article class="card book"><img src="img/book-travel.jpg" alt="「AI와 함께하는 여행 기록 설명서」 표지. 성당 앞에서 손을 흔드는 두 캐릭터" loading="lazy" width="758" height="1132"><div class="book-meta"><small>실용서 · 2026.3</small><h4>「AI와 함께하는 여행 기록 설명서」</h4><p class="buy"><a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012661272" target="_blank" rel="noopener">교보문고</a> · <a href="https://www.yes24.com/product/goods/181871237" target="_blank" rel="noopener">예스24</a></p></div></article>
   </div>
 </section>
 
-<section class="section" id="books">
-  <div class="wrap">
-    <div class="head">
-      <h2>글로 건네는<br>또 하나의 목소리</h2>
-      <p>노래로 하던 이야기를 책으로도 씁니다. AI를 창작의 동료로 삼아 펴낸 두 권의 전자책입니다.</p>
-    </div>
-    <div class="books">
-      <article class="book">
-        <img src="img/book-luck.jpg" alt="「나의 행운 찾기」 표지. 노을빛 하늘을 배경으로 네잎클로버를 든 손" loading="lazy" width="754" height="1204">
-        <div>
-          <span class="role">어른을 위한 동화 · 작가와</span>
-          <h3>나의 행운 찾기</h3>
-          <dl class="meta"><dt>출간</dt><dd>2026년 2월 27일</dd><dt>ISBN</dt><dd>979-11-421-9508-2</dd></dl>
-          <p>"왜 나만 안 될까?" 행운을 잃어버렸다고 믿었던 한 여자가 사랑과 기회, 소중한 사람을 잃은 뒤 다시 자신의 행운을 발견해 가는 이야기입니다. 글 이지연, 그림 AI.</p>
-          <div class="buy"><a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012648228" target="_blank" rel="noopener">교보문고</a><a href="https://www.yes24.com/product/goods/181001526" target="_blank" rel="noopener">예스24</a></div>
-        </div>
-      </article>
-      <article class="book">
-        <img src="img/book-travel.jpg" alt="「AI와 함께하는 여행 기록 설명서」 표지. 성당 앞에서 손을 흔드는 두 캐릭터" loading="lazy" width="758" height="1132">
-        <div>
-          <span class="role">생성형 AI 실용서 · 작가와</span>
-          <h3>AI와 함께하는 여행 기록 설명서</h3>
-          <dl class="meta"><dt>출간</dt><dd>2026년 3월 4일</dd><dt>ISBN</dt><dd>979-11-421-9556-3</dd></dl>
-          <p>정보를 모으는 여행에서 내가 직접 운영하는 여행으로. 생성형 AI를 여행 가이드 삼아 현장에서 흔들림 없이 움직이고, 추억을 원하는 방식으로 기록하는 방법을 담았습니다.</p>
-          <div class="buy"><a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012661272" target="_blank" rel="noopener">교보문고</a><a href="https://www.yes24.com/product/goods/181871237" target="_blank" rel="noopener">예스24</a></div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="section stage" id="stage">
-  <div class="wrap">
-    <div class="head">
-      <h2>무대를 기획하고,<br>무대에서 인정받다</h2>
-      <p>청소년이 주인공이 되는 무대를 직접 기획하고 연출해 왔습니다.</p>
-    </div>
-    <div class="stages">
-      <article class="st award">
-        <span class="yr">2022. 12</span>
-        <h3>제3회 캐롤 콘테스트 보컬상</h3>
-        <p>신한대학교 주최. 이호석 &amp; 이지연 팀으로 「Merry Christmas To You」를 불러 보컬상을 받았습니다.</p>
-      </article>
-      <article class="st">
-        <span class="yr">2017. 11</span>
-        <h3>지구촌합창단 제8회 정기공연 총연출</h3>
-        <p>안산시 다문화지원본부 주최. 다문화가정과 내국인가정 청소년이 함께 서는 합창 무대를 재즈밴드 협연의 콘서트 형식으로 연출했습니다.</p>
-      </article>
-      <article class="st">
-        <span class="yr">2012. 12</span>
-        <h3>청소년 재능 콘테스트 「Pro Bono Volunteer Contest」 연출</h3>
-        <p>한국관광공사 제주지사 주최. 댄스, 전통무용, 악기, 성악, 뮤지컬 등 30팀이 지원해 본선 10팀, 약 150명이 함께한 무대를 연출했습니다.</p>
-      </article>
-      <article class="st">
-        <span class="yr">2012. 11</span>
-        <h3>재능기부 게릴라콘서트 연출</h3>
-        <p>한국관광공사 제주지사 주최. 제주 공연문화 활성화를 위해 사흘간 제주 지역 다섯 학교를 찾아가 약 1,200명의 학생과 만났습니다.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="career">
-  <div class="wrap">
-    <div class="head">
+<section class="career" id="career">
+  <div class="wrap career-in">
+    <div class="sec-head">
+      <p class="eyebrow">CAREER</p>
       <h2>소개보다 기록으로</h2>
-      <p>교육과 연구, 사역의 길을 정리했습니다. 2020년부터 안산 · 안양 지역 초 · 중 · 고등학교에 출강하고 있습니다.</p>
     </div>
-    <div class="career">
-      <div class="tl">
-        <h3>강의 경력</h3>
-        <ol class="cl">
-          <li>한국AI융합연구원 AI연구원 <span>(2025.12~현재)</span></li>
-          <li>중학교 「AI로 음악 만들기」 특강 강사(안산) <span>(2026)</span></li>
-          <li>중학교 보컬동아리 강사(안산) <span>(2020.05~현재)</span></li>
-          <li>초등학교 늘봄 음악놀이 강사(안양) <span>(2026)</span></li>
-          <li>중학교 뮤지컬 문화예술교육강사(안산) <span>(2025)</span></li>
-          <li>중학교 자유학기 보컬·가창 협력강사(안산) <span>(2021~2024)</span></li>
-          <li>중학교 캘리그라피 동아리 강사(안산) <span>(2022)</span></li>
-          <li>경기꿈의학교 「이지(ezsy) 캘리그라피」 대표·주강사(안산) <span>(2022, 경기도교육청 공모 선정)</span></li>
-          <li>중·고등학교 보컬·캘리그라피 진로직업 특강(안산) <span>(2021~2022)</span></li>
-        </ol>
+    <div class="cv">
+      <div class="cv-col">
+        <h3>강의</h3>
+        <ul>
+          <li><b>2026</b> · 중학교 「AI로 음악 만들기」 특강 강사(안산)</li>
+          <li><b>2020.05~현재</b> · 중학교 보컬동아리 강사(안산)</li>
+          <li><b>2026</b> · 초등학교 늘봄 음악놀이 강사(안양)</li>
+          <li><b>2025</b> · 중학교 뮤지컬 문화예술교육강사(안산)</li>
+          <li><b>2021~2024</b> · 중학교 자유학기 보컬·가창 협력강사(안산)</li>
+          <li><b>2022</b> · 중학교 캘리그라피 동아리 강사(안산)</li>
+          <li><b>2022</b> · 경기꿈의학교 「이지(ezsy) 캘리그라피」 대표·주강사(안산)<small>경기도교육청 공모 선정</small></li>
+          <li><b>2021~2022</b> · 중·고등학교 보컬·캘리그라피 진로직업 특강(안산)</li>
+        </ul>
       </div>
-      <div class="tl">
-        <h3>학력 · 저서</h3>
-        <ol class="cl">
-          <li>Georgia Central University 경영학 박사과정 <span>(재학)</span></li>
-          <li>한세대학교 신학대학원 목회학석사(M.Div.) <span>(2026.02)</span></li>
-          <li>심리학 학사 <span>(2023)</span></li>
-          <li>명지전문대학 보컬 전공 <span>(2007.02)</span></li>
-          <li>저서 「나의 행운 찾기」 · 「AI와 함께하는 여행 기록 설명서」 <span>(2026, 작가와)</span></li>
-        </ol>
-        <h3 style="margin-top:32px">음악 · 사역 활동 <small>(현재 진행)</small></h3>
-        <ol class="cl">
-          <li>CCM가수 솔로 활동 <span>(현재)</span></li>
-          <li>부부 듀엣 하준(이호석) &amp; 이지연 활동 <span>(현재)</span></li>
-          <li>사단법인 꿈이 있는 미래 Yo! Song·VBS 음반 보컬디렉터 <span>(~2020)</span></li>
-          <li>어린이 찬양 음반 뮤직디렉터 <span>(2008·2010·2014)</span></li>
-          <li>안양드림교회 전도사·찬양인도자·성가대 지휘자 <span>(현재)</span></li>
-          <li>지구촌합창단 제8회 정기공연 총연출 <span>(2017)</span></li>
-          <li>한국관광공사 제주지사 재능기부 게릴라콘서트·청소년 재능 콘테스트 연출 <span>(2012)</span></li>
-        </ol>
+      <div class="cv-col">
+        <h3>학력·연구</h3>
+        <ul>
+          <li><b>2025.12~현재</b> · 한국AI융합연구원 AI연구원</li>
+          <li><b>재학</b> · Georgia Central University 경영학 박사과정</li>
+          <li><b>2026.02</b> · 한세대학교 신학대학원 목회학석사(M.Div.)</li>
+          <li><b>2023</b> · 심리학 학사</li>
+          <li><b>2007.02</b> · 명지전문대학 보컬 전공</li>
+          <li><b>2026</b> · 저서 「나의 행운 찾기」 · 「AI와 함께하는 여행 기록 설명서」<small>작가와</small></li>
+        </ul>
+      </div>
+      <div class="cv-col" id="stage">
+        <h3>무대·수상</h3>
+        <ul>
+          <li><b>2022.12</b> · 신한대학교 제3회 캐롤 콘테스트 보컬상<small>이호석 &amp; 이지연 팀, 「Merry Christmas To You」</small></li>
+          <li><b>2017.11</b> · 지구촌합창단 제8회 정기공연 총연출<small>안산시 다문화지원본부 주최 · 다문화가정과 내국인가정 청소년 합창, 재즈밴드 협연</small></li>
+          <li><b>2012.12</b> · 청소년 재능 콘테스트 「Pro Bono Volunteer Contest」 연출<small>한국관광공사 제주지사 주최 · 30팀 지원, 본선 10팀 약 150명</small></li>
+          <li><b>2012.11</b> · 재능기부 게릴라콘서트 연출<small>한국관광공사 제주지사 주최 · 사흘간 제주 다섯 학교, 학생 약 1,200명</small></li>
+        </ul>
+        <h4>음악·사역 활동</h4>
+        <ul>
+          <li><b>현재</b> · CCM가수 솔로 활동</li>
+          <li><b>현재</b> · 부부 듀엣 하준(이호석) &amp; 이지연 활동</li>
+          <li><b>현재</b> · 안양드림교회 전도사·찬양인도자·성가대 지휘자</li>
+          <li><b>~2020</b> · 사단법인 꿈이 있는 미래 Yo! Song·VBS 음반 보컬디렉터</li>
+          <li><b>2008·2010·2014</b> · 어린이 찬양 음반 뮤직디렉터</li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section" id="news">
-  <div class="wrap">
-    <div class="head">
-      <h2>이지 자료실</h2>
-      <p>AI 도구·교육·창작·수업·창업·교회·행정 소식과 내려받는 무료 수업자료를 모읍니다. 교실에서 있었던 수업 이야기는 블로그 「ezsy 이지노트」에 기록합니다.</p>
-    </div>
-    <div class="nl-chips" id="nl-chips" aria-label="자료 분류"></div>
-    <div class="nl-list" id="nl-list"><article class="nl-item" id="modu-ai-free-launch-dec-15"><figure class="nl-fig"><img src="img/modu-ai-free-launch-dec-15.webp" alt="햇살이 드는 거실 탁자 위에 글자 없는 대화 화면의 스마트폰과 TV 리모컨이 놓인 사진 위에 &#x27;모두의 AI 무료 제공&#x27;, &#x27;12월 15일 출시&#x27; 제목과 &#x27;에이닷올·톡톡박사·이음큐브&#x27; 띠가 있고, 오른쪽에 과학기술정보통신부 「모두의 AI」 안내 그림이 놓인 그림" loading="lazy" width="1600" height="900"><figcaption>AI 생성 배경 이미지 · 오른쪽은 과학기술정보통신부 「모두의 AI」 안내 그림(2026.10.26 보도자료 붙임)</figcaption></figure><div class="nl-meta"><span class="nl-cat">AI 도구</span><time datetime="2026-12-05">2026. 12. 5</time></div><h3>「모두의 AI」 12월 15일 출시 예정, 에이닷올·톡톡박사·이음큐브 무료 제공</h3><p class="nl-sum">과기정통부가 12월 2일 전 국민 AI 서비스 이름을 「모두의 AI」로 확정하고, 12월 15일(화) SKT 에이닷올·카카오 톡톡박사·KT 이음큐브를 함께 내놓는다고 밝혔습니다. 과기정통부 안내 자료에는 기본 AI 서비스를 구독료 없이 제공한다고 적혀 있습니다.</p><a class="nl-read" aria-label="「모두의 AI」 12월 15일 출시 예정, 에이닷올·톡톡박사·이음큐브 무료 제공 노트 읽기" href="news/modu-ai-free-launch-dec-15.html">노트 읽기 →</a></article><article class="nl-item" id="google-search-history-ai-training-control"><figure class="nl-fig"><img src="img/google-search-history-ai-training-control.webp" alt="햇살 드는 거실 낮은 탁자 위에 화면이 켜진 스마트폰, 펼친 종이 지도, 작은 종이 쇼핑백, 머그컵이 놓인 사진 위에 &#x27;검색 기록은 켜 둔 채 AI 학습만 끄는 설정&#x27; 제목과 &#x27;구글 · 전 세계 순차 적용&#x27; 띠가 있고, 오른쪽에 Google 앱 아이콘이 놓인 그림" loading="lazy" width="1600" height="900"><figcaption>AI 생성 배경 이미지 · 오른쪽은 앱스토어의 Google 앱 아이콘(Google)</figcaption></figure><div class="nl-meta"><span class="nl-cat">AI 도구</span><time datetime="2026-12-05">2026. 12. 5</time></div><h3>구글 검색 기록은 켜 둔 채 AI 학습만 끄는 설정, 적용 대상과 바꾸는 순서</h3><p class="nl-sum">구글이 11월 30일 검색 서비스 기록은 켜 둔 채 생성형 AI 모델 학습만 끄는 설정을 발표했습니다. 검색·지도·쇼핑 등이 대상이고, 앞으로 몇 달 동안 전 세계에 차례로 적용됩니다.</p><a class="nl-read" aria-label="구글 검색 기록은 켜 둔 채 AI 학습만 끄는 설정, 적용 대상과 바꾸는 순서 노트 읽기" href="news/google-search-history-ai-training-control.html">노트 읽기 →</a></article><article class="nl-item" id="moe-msit-school-genai-guidebook"><figure class="nl-fig"><img src="img/moe-msit-school-genai-guidebook.webp" alt="아무도 없는 밝은 교실 교탁 위에 표지에 글자 없는 얇은 안내 책자 두 권과 태블릿이 놓인 사진 위에 &#x27;생성형 AI 활용 안내서&#x27; &#x27;학생용·교사용 연내 확정&#x27; 제목과 &#x27;교육부·과기정통부 12월 4일&#x27; 띠가 있는 그림" loading="lazy" width="1600" height="900"><figcaption>AI 생성 이미지 · 실제 교실이나 안내서 실물이 아님</figcaption></figure><div class="nl-meta"><span class="nl-cat">AI 교육</span><time datetime="2026-12-05">2026. 12. 5</time></div><h3>초·중등 생성형 AI 활용 안내서, 학생용·교사용 연내 확정해 학교 배포 계획</h3><p class="nl-sum">교육부·과기정통부가 12월 4일 AI 인재양성 협력 전담팀 2차 회의에서 초·중등 생성형 AI 활용 안내서(학생용·교사용)를 연내 확정해 학교에 배포할 계획이라고 밝혔습니다. 안내서 구성과 개발 경과, 대학 25곳 협력 논의를 정리했습니다.</p><a class="nl-read" aria-label="초·중등 생성형 AI 활용 안내서, 학생용·교사용 연내 확정해 학교 배포 계획 노트 읽기" href="news/moe-msit-school-genai-guidebook.html">노트 읽기 →</a></article><article class="nl-item" id="ai-song-sbs-inkigayo-first-win"><figure class="nl-fig"><img src="img/ai-song-sbs-inkigayo-first-win.webp" alt="보랏빛과 주황빛 조명이 켜진 빈 음악방송 무대 사진 위에 &#x27;AI 곡 인기가요 1위&#x27;, &#x27;점수 내역과 제작 방식&#x27; 제목과 &#x27;총점 4,997점 1위&#x27; 띠가 있는 그림" loading="lazy" width="1600" height="900"><figcaption>AI 생성 이미지 · 실제 방송 무대나 음반 표지가 아님</figcaption></figure><div class="nl-meta"><span class="nl-cat">AI 창작</span><time datetime="2026-12-05">2026. 12. 5</time></div><h3>AI 곡 인기가요 1위, 「꿈꾸던 어른이 되었나요?」 점수 내역과 제작 방식</h3><p class="nl-sum">AI 음악 프로젝트 머무르의 「꿈꾸던 어른이 되었나요?」가 11월 29일 SBS 「인기가요」 1위에 올랐습니다. SBS 공식 차트에서 총점 4,997점 가운데 음원 점수가 4,883점이고, 앨범·SNS·실시간 앱투표 점수는 0점입니다.</p><a class="nl-read" aria-label="AI 곡 인기가요 1위, 「꿈꾸던 어른이 되었나요?」 점수 내역과 제작 방식 노트 읽기" href="news/ai-song-sbs-inkigayo-first-win.html">노트 읽기 →</a></article><article class="nl-item" id="kice-ai-literacy-global-framework"><figure class="nl-fig"><img src="img/kice-ai-literacy-global-framework.webp" alt="햇살 드는 초등학교 교실 책상 위에 글자 없는 색색의 포스트잇이 붙은 투표판과 연필로 복도를 그린 종이, 색연필이 놓인 사진 위에 &#x27;AI 소양 4개 영역, AI가 틀리는 이유 수업&#x27; 제목과 &#x27;평가원 현장의 재구성 3호&#x27; 띠가 있는 그림" loading="lazy" width="1600" height="900"><figcaption>AI 생성 이미지 · 실제 수업 현장이나 발간물 화면이 아님</figcaption></figure><div class="nl-meta"><span class="nl-cat">AI 수업</span><time datetime="2026-12-05">2026. 12. 5</time></div><h3>평가원 AI 소양 교육 자료, 4개 영역과 AI가 틀리는 이유 배우는 수업 모형</h3><p class="nl-sum">한국교육과정평가원이 12월 3일 「KICE 현장의 재구성」 제3호 「AI 소양 교육 강화를 위한 글로벌 프레임워크 분석」을 발간했습니다. 국제 기준 비교표, AI 이해·협업·공존·융합 4개 영역, 디지털 기기 없이 하는 수업 모형의 단계와 가정 활동을 정리했습니다.</p><a class="nl-read" aria-label="평가원 AI 소양 교육 자료, 4개 영역과 AI가 틀리는 이유 배우는 수업 모형 노트 읽기" href="news/kice-ai-literacy-global-framework.html">노트 읽기 →</a></article><article class="nl-item" id="tossplace-pos-jangsa-ai"><figure class="nl-fig"><img src="img/tossplace-pos-jangsa-ai.webp" alt="아침 햇살이 드는 동네 카페 계산대 위 태블릿에 글자 없는 그래프가 떠 있는 사진 위에 &#x27;토스포스 AI 출시&#x27; &#x27;동네 매출 비교&#x27; 제목과 &#x27;토스 포스 카페·음식점&#x27; 띠가 있고, 오른쪽에 토스플레이스 공식 글의 동네 매출 비교 화면 이미지가 놓인 그림" loading="lazy" width="1600" height="900"><figcaption>AI 생성 배경 이미지 · 오른쪽은 토스플레이스 공식 글의 대표 이미지(토스플레이스 사장님 스토리)</figcaption></figure><div class="nl-meta"><span class="nl-cat">AI 창업</span><time datetime="2026-12-05">2026. 12. 5</time></div><h3>토스포스 AI(장사 AI) 출시, 오늘 장사 브리핑·동네 매출 비교와 이용 조건</h3><p class="nl-sum">토스플레이스가 11월 30일 토스 포스를 쓰는 카페·음식점용 AI 기능 &#x27;토스포스 AI&#x27;(앱 표시 이름 &#x27;장사 AI&#x27;)를 내놓았습니다. 오늘 장사 브리핑과 동네 매출 비교, 쓰는 곳과 요금 보도를 정리했습니다.</p><a class="nl-read" aria-label="토스포스 AI(장사 AI) 출시, 오늘 장사 브리핑·동네 매출 비교와 이용 조건 노트 읽기" href="news/tossplace-pos-jangsa-ai.html">노트 읽기 →</a></article></div><!--/nl-list-->
-    <div class="nl-older">
-      <div class="nl-older-head"><h3>지난 노트</h3><p>분류 버튼을 누르면 분류별로 모아 볼 수 있습니다</p></div>
-      <div class="nl-past" id="nl-older"><article class="nl-pitem" id="gemini-notebook-flashcards-update"><div class="nl-meta"><span class="nl-cat">AI 도구</span><time datetime="2026-11-28">2026. 11. 28</time></div><h4><a class="nl-read" href="news/gemini-notebook-flashcards-update.html">제미나이 노트북(옛 노트북LM) 플래시카드에 그림·스톱워치·복습 알림 추가</a></h4></article><article class="nl-pitem" id="claude-artifacts-install-as-app"><div class="nl-meta"><span class="nl-cat">AI 도구</span><time datetime="2026-11-28">2026. 11. 28</time></div><h4><a class="nl-read" href="news/claude-artifacts-install-as-app.html">클로드 아티팩트를 맥·윈도우 앱으로 설치, 무료 포함 전 요금제 베타와 권한 정리</a></h4></article><article class="nl-pitem" id="ebs-ai-esof-open"><div class="nl-meta"><span class="nl-cat">AI 교육</span><time datetime="2026-11-28">2026. 11. 28</time></div><h4><a class="nl-read" href="news/ebs-ai-esof-open.html">EBS &#x27;AI이솦&#x27; 11월 26일 오픈, 생성형 AI 5종 무료 실습과 이용 조건</a></h4></article><article class="nl-pitem" id="tidal-ai-music-policy-december"><div class="nl-meta"><span class="nl-cat">AI 창작</span><time datetime="2026-11-28">2026. 11. 28</time></div><h4><a class="nl-read" href="news/tidal-ai-music-policy-december.html">타이달, 12월 9일부터 AI로만 만든 곡 거부·삭제: 대상과 유통 조건</a></h4></article><article class="nl-pitem" id="kice-middle-school-digital-tools"><div class="nl-meta"><span class="nl-cat">AI 수업</span><time datetime="2026-11-28">2026. 11. 28</time></div><h4><a class="nl-read" href="news/kice-middle-school-digital-tools.html">중학교 5개 교과 디지털 도구·생성형 AI 수업 방안, 평가원 연구리포트 16호</a></h4></article><article class="nl-pitem" id="church-culture-trend-2027-forum"><div class="nl-meta"><span class="nl-cat">AI 교회·행정</span><time datetime="2026-11-28">2026. 11. 28</time></div><h4><a class="nl-read" href="news/church-culture-trend-2027-forum.html">문화포럼 &#x27;2027 문화선교트렌드&#x27; 12월 8일, AI 미디어 발제와 신청 방법</a></h4></article><article class="nl-pitem" id="gemini-tasks-free-korea"><div class="nl-meta"><span class="nl-cat">AI 도구</span><time datetime="2026-11-22">2026. 11. 22</time></div><h4><a class="nl-read" href="news/gemini-tasks-free-korea.html">제미나이 &#x27;태스크&#x27; 한국 포함 6개국 무료, 쓰는 조건과 미국 먼저 되는 기능</a></h4></article><article class="nl-pitem" id="moe-teacher-ai-bigtech-training"><div class="nl-meta"><span class="nl-cat">AI 교육</span><time datetime="2026-11-22">2026. 11. 22</time></div><h4><a class="nl-read" href="news/moe-teacher-ai-bigtech-training.html">MS·구글·AWS 사옥에서 교사 240명 AI 연수, 회사별 날짜와 실습 내용</a></h4></article><article class="nl-pitem" id="suno-visuals-lyric-video"><div class="nl-meta"><span class="nl-cat">AI 창작</span><time datetime="2026-11-22">2026. 11. 22</time></div><h4><a class="nl-read" href="news/suno-visuals-lyric-video.html">수노(Suno) &#x27;비주얼&#x27; 공개, 15초 가사 영상·앨범 아트 만드는 방법과 크레딧</a></h4></article><article class="nl-pitem" id="incheon-science-museum-ai-video-class"><div class="nl-meta"><span class="nl-cat">AI 수업</span><time datetime="2026-11-22">2026. 11. 22</time></div><h4><a class="nl-read" href="news/incheon-science-museum-ai-video-class.html">인천 중·고생 60명 과학관 AI 영상 수업, 해설 영상·쇼츠 제작 순서 정리</a></h4></article><article class="nl-pitem" id="bok-generative-ai-work-survey-2026"><div class="nl-meta"><span class="nl-cat">AI 창업</span><time datetime="2026-11-22">2026. 11. 22</time></div><h4><a class="nl-read" href="news/bok-generative-ai-work-survey-2026.html">한국은행 조사, 업무에 생성형 AI 쓰는 취업자 66.5%와 시간 절감률·구독료</a></h4></article><article class="nl-pitem" id="ai-era-next-generation-church-education-book"><div class="nl-meta"><span class="nl-cat">AI 교회·행정</span><time datetime="2026-11-22">2026. 11. 22</time></div><h4><a class="nl-read" href="news/ai-era-next-generation-church-education-book.html">교회교육서 『AI 대전환 시대, 연결과 단절 사이에 선 다음세대』 장별 내용</a></h4></article><article class="nl-pitem" id="chatgpt-voice-mode-gpt-live"><div class="nl-meta"><span class="nl-cat">AI 도구</span><time datetime="2026-11-16">2026. 11. 16</time></div><h4><a class="nl-read" href="news/chatgpt-voice-mode-gpt-live.html">챗GPT 고급·표준 음성 12월 11일 종료, GPT-Live로 바뀌는 점</a></h4></article><article class="nl-pitem" id="seoul-digital-ethics-experience-center"><div class="nl-meta"><span class="nl-cat">AI 교육</span><time datetime="2026-11-16">2026. 11. 16</time></div><h4><a class="nl-read" href="news/seoul-digital-ethics-experience-center.html">국립어린이청소년도서관에 문 연 서울 디지털윤리체험관, 체험 9종과 이용 방법</a></h4></article><article class="nl-pitem" id="google-flow-artist-tools"><div class="nl-meta"><span class="nl-cat">AI 창작</span><time datetime="2026-11-16">2026. 11. 16</time></div><h4><a class="nl-read" href="news/google-flow-artist-tools.html">구글 플로우(Flow) 예술가 도구 5종 공개, 쓸 수 있는 조건과 사용 방법</a></h4></article><article class="nl-pitem" id="gyeonggi-teacher-ai-creative-training"><div class="nl-meta"><span class="nl-cat">AI 수업</span><time datetime="2026-11-16">2026. 11. 16</time></div><h4><a class="nl-read" href="news/gyeonggi-teacher-ai-creative-training.html">동두천양주·이천·안양과천 교원 AI 창작 연수, 영상·전자책·수업자료 과정 정리</a></h4></article><article class="nl-pitem" id="sbiz-free-ai-class-2026-11"><div class="nl-meta"><span class="nl-cat">AI 창업</span><time datetime="2026-11-16">2026. 11. 16</time></div><h4><a class="nl-read" href="news/sbiz-free-ai-class-2026-11.html">소상공인 무료 AI 교육 11월 18~27일, 뤼튼·캐시노트 일정과 신청 방법</a></h4></article><article class="nl-pitem" id="noel-chapel-online-church-ai"><div class="nl-meta"><span class="nl-cat">AI 교회·행정</span><time datetime="2026-11-16">2026. 11. 16</time></div><h4><a class="nl-read" href="news/noel-chapel-online-church-ai.html">온라인 「노엘 예배당」과 AI로 만든 가상 종교 공간, 기능과 신학자 의견</a></h4></article><article class="nl-pitem" id="claude-sheets-whiteboards-beta"><div class="nl-meta"><span class="nl-cat">AI 도구</span><time datetime="2026-11-12">2026. 11. 12</time></div><h4><a class="nl-read" href="news/claude-sheets-whiteboards-beta.html">클로드 시트·화이트보드 베타 공개, 쓸 수 있는 요금제와 하는 일 정리</a></h4></article><article class="nl-pitem" id="gyeonggi-student-ai-guideline"><div class="nl-meta"><span class="nl-cat">AI 교육</span><time datetime="2026-11-12">2026. 11. 12</time></div><h4><a class="nl-read" href="news/gyeonggi-student-ai-guideline.html">경기도교육청 학생 AI 활용 기준안, 초등은 교사 감독·고교는 출처 공개</a></h4></article><article class="nl-pitem" id="jeonbuk-ai-music-shortform-contest"><div class="nl-meta"><span class="nl-cat">AI 창작</span><time datetime="2026-11-12">2026. 11. 12</time></div><h4><a class="nl-read" href="news/jeonbuk-ai-music-shortform-contest.html">AI 음악 숏폼 공모전 「전북에 빠졌쏭」 11월 19일 마감, 참가 조건과 제출물</a></h4></article><article class="nl-pitem" id="gunsan-middle-school-ai-music-career"><div class="nl-meta"><span class="nl-cat">AI 수업</span><time datetime="2026-11-12">2026. 11. 12</time></div><h4><a class="nl-read" href="news/gunsan-middle-school-ai-music-career.html">군산 중학생 2,560명 AI 진로체험, 작곡·게임·티셔츠 디자인 과정 정리</a></h4></article><article class="nl-pitem" id="chatgpt-business-hub-beta"><div class="nl-meta"><span class="nl-cat">AI 창업</span><time datetime="2026-11-12">2026. 11. 12</time></div><h4><a class="nl-read" href="news/chatgpt-business-hub-beta.html">&#x27;비즈니스 인 챗GPT&#x27; 베타, 회사 정보·상품 가격·재고를 기업이 직접 관리</a></h4></article><article class="nl-pitem" id="pastor-ai-seminars-2026-11"><div class="nl-meta"><span class="nl-cat">AI 교회·행정</span><time datetime="2026-11-12">2026. 11. 12</time></div><h4><a class="nl-read" href="news/pastor-ai-seminars-2026-11.html">목원대·제일신마산교회 목회자 AI 세미나, 설교 자료부터 교회 홈페이지까지</a></h4></article><article class="nl-pitem" id="robotworld-2026"><div class="nl-meta"><span class="nl-cat">AI 도구</span><time datetime="2026-11-09">2026. 11. 9</time></div><h4><a class="nl-read" href="news/robotworld-2026.html">2026 로보월드 11월 4~7일 킨텍스, 402개 기업이 선보인 로봇 정리</a></h4></article><article class="nl-pitem" id="ai-content-festival-2026"><div class="nl-meta"><span class="nl-cat">AI 창작</span><time datetime="2026-11-09">2026. 11. 9</time></div><h4><a class="nl-read" href="news/ai-content-festival-2026.html">AI 콘텐츠 페스티벌 2026, 11월 11일 사전등록 마감과 오픈클래스 정리</a></h4></article><article class="nl-pitem" id="ai-ethics-on-camp-2026"><div class="nl-meta"><span class="nl-cat">AI 수업</span><time datetime="2026-11-09">2026. 11. 9</time></div><h4><a class="nl-read" href="news/ai-ethics-on-camp-2026.html">청소년 AI윤리 ON 캠프, &#x27;세종대왕 스마트폰&#x27; 틀린 전제 질문과 프로그램 순서 정리</a></h4></article><article class="nl-pitem" id="chatgpt-desktop-chat-work-merge"><div class="nl-meta"><span class="nl-cat">AI 도구</span><time datetime="2026-11-09">2026. 11. 9</time></div><h4><a class="nl-read" href="news/chatgpt-desktop-chat-work-merge.html">챗GPT 데스크톱 앱, &#x27;채팅&#x27;·&#x27;워크&#x27; 탭을 하나로 합친다: 코덱스는 따로 유지</a></h4></article><article class="nl-pitem" id="vrew-typecast-ai-voices"><div class="nl-meta"><span class="nl-cat">AI 창작</span><time datetime="2026-11-09">2026. 11. 9</time></div><h4><a class="nl-read" href="news/vrew-typecast-ai-voices.html">영상 편집 앱 &#x27;브루&#x27;에 타입캐스트 AI 목소리 53종, 한 달 만에 2천만 자 사용</a></h4></article><article class="nl-pitem" id="suno-midi-create"><div class="nl-meta"><span class="nl-cat">AI 창작</span><time datetime="2026-11-09">2026. 11. 9</time></div><h4><a class="nl-read" href="news/suno-midi-create.html">수노(Suno) MIDI 파일로 곡 시작하기, 쓸 수 있는 요금제와 사용 방법 정리</a></h4></article><article class="nl-pitem" id="aiot-korea-exhibition-2026"><div class="nl-meta"><span class="nl-cat">AI 도구</span><time datetime="2026-11-03">2026. 11. 3</time></div><h4><a class="nl-read" href="news/aiot-korea-exhibition-2026.html">2026 AIoT 국제전시회 11월 3~5일 코엑스, 관람 조건과 날짜별 행사 정리</a></h4></article><article class="nl-pitem" id="my-brand-song-class-materials"><div class="nl-meta"><span class="nl-cat">수업자료</span><time datetime="2026-10-30">2026. 10. 30</time></div><h4><a class="nl-read" href="news/my-brand-song-class-materials.html">「나의 브랜드송 만들기」 수업자료 3종 무료 내려받기: 워크북, 수업 슬라이드, 인포그래픽</a></h4></article><article class="nl-pitem" id="pickle-ai-agent"><div class="nl-meta"><span class="nl-cat">AI 도구</span><time datetime="2026-10-29">2026. 10. 29</time></div><h4><a class="nl-read" href="news/pickle-ai-agent.html">전화도 예약도 대신 하는 AI 「피클」, 설치 방법과 장단점</a></h4></article><article class="nl-pitem" id="ai-dependence-survey"><div class="nl-meta"><span class="nl-cat">AI 교육</span><time datetime="2026-10-29">2026. 10. 29</time></div><h4><a class="nl-read" href="news/ai-dependence-survey.html">AI로 공부하는 학생 10명 중 7명 &quot;과제를 AI에 맡긴다&quot;, 언론재단 AI 의존 조사 결과</a></h4></article><article class="nl-pitem" id="instinct-ai-assistant"><div class="nl-meta"><span class="nl-cat">AI 도구</span><time datetime="2026-10-29">2026. 10. 29</time></div><h4><a class="nl-read" href="news/instinct-ai-assistant.html">문자 한 통으로 일하는 AI 비서 「인스팅트」, 시작 방법과 장단점</a></h4></article><article class="nl-pitem" id="steelay-ai-film"><div class="nl-meta"><span class="nl-cat">AI 창작</span><time datetime="2026-10-29">2026. 10. 29</time></div><h4><a class="nl-read" href="news/steelay-ai-film.html">AI로 만든 장편 영화 &#x27;스틸레이&#x27;, 개봉 8일 관객 5,323명: 숫자로 보는 AI 영화 흥행</a></h4></article><article class="nl-pitem" id="gemini-4-carbon"><div class="nl-meta"><span class="nl-cat">AI 도구</span><time datetime="2026-10-29">2026. 10. 29</time></div><h4><a class="nl-read" href="news/gemini-4-carbon.html">구글 &#x27;제미나이 4 카본&#x27; 공개, 지금 쓸 수 있는 사람과 성능·요금 정리</a></h4></article><article class="nl-pitem" id="asian-publishers-week-2026"><div class="nl-meta"><span class="nl-cat">AI 창작</span><time datetime="2026-10-29">2026. 10. 29</time></div><h4><a class="nl-read" href="news/asian-publishers-week-2026.html">&#x27;2026 아시아 출판 주간&#x27; 11월 3~6일, AI 시대 출판을 논의하는 일정과 웹진 정리</a></h4></article><article class="nl-pitem" id="click-on-ai-season2"><div class="nl-meta"><span class="nl-cat">AI 교육</span><time datetime="2026-10-23">2026. 10. 23</time></div><h4><a class="nl-read" href="news/click-on-ai-season2.html">초등학생도 AI를 체험할 수 있을까? 클릭온 AI 시즌2, 11월 25일까지</a></h4></article><article class="nl-pitem" id="ai-music-royalty-2026"><div class="nl-meta"><span class="nl-cat">AI 창작</span><time datetime="2026-10-23">2026. 10. 23</time></div><h4><a class="nl-read" href="news/ai-music-royalty-2026.html">AI로 만든 노래도 저작권료를 받을 수 있을까? 2026년 가을 현재 상황 정리</a></h4></article><article class="nl-pitem" id="claude-duet"><div class="nl-meta"><span class="nl-cat">AI 도구</span><time datetime="2026-10-23">2026. 10. 23</time></div><h4><a class="nl-read" href="news/claude-duet.html">앱을 닫아도 일하는 AI 비서 「Claude Duet」, 챗봇과 무엇이 다른가</a></h4></article><article class="nl-pitem" id="ncck-ai-church-seminar"><div class="nl-meta"><span class="nl-cat">AI 교회·행정</span><time datetime="2026-10-23">2026. 10. 23</time></div><h4><a class="nl-read" href="news/ncck-ai-church-seminar.html">인문학자·신학자·목회자에게 묻는 AI 시대 교회의 길, 10월 26일 세미나</a></h4></article><article class="nl-pitem" id="ai-digital-textbook-2026"><div class="nl-meta"><span class="nl-cat">AI 교육</span><time datetime="2026-10-23">2026. 10. 23</time></div><h4><a class="nl-read" href="news/ai-digital-textbook-2026.html">AI 교과서는 어디로 갔나: 교육자료 전환 1년여, 숫자로 보는 학교 현장</a></h4></article><article class="nl-pitem" id="ai-textbook-2028"><div class="nl-meta"><span class="nl-cat">AI 교육</span><time datetime="2026-10-23">2026. 10. 23</time></div><h4><a class="nl-read" href="news/ai-textbook-2028.html">학교에 AI 교과서가 들어올까? 2028년 3월 도입 예정, 정부 방침 한눈에</a></h4></article></div><!--/nl-older-->
-    </div>
-    <div class="nl-more"><a class="btn ghost" href="news.html">자료 모두 보기</a></div>
-    <div class="nl-subwrap">
+<section class="wrap news" id="news">
+  <div class="news-head">
+    <div class="sec-head"><p class="eyebrow">AI NOTES</p><h2>이지 자료실</h2></div>
+    <a class="more" href="news.html">자료 모두 보기 →</a>
+  </div>
+  <div class="nl-list" id="nl-list"><article class="nl-item" id="modu-ai-free-launch-dec-15"><figure class="nl-fig"><img src="img/modu-ai-free-launch-dec-15.webp" alt="햇살이 드는 거실 탁자 위에 글자 없는 대화 화면의 스마트폰과 TV 리모컨이 놓인 사진 위에 &#x27;모두의 AI 무료 제공&#x27;, &#x27;12월 15일 출시&#x27; 제목과 &#x27;에이닷올·톡톡박사·이음큐브&#x27; 띠가 있고, 오른쪽에 과학기술정보통신부 「모두의 AI」 안내 그림이 놓인 그림" loading="lazy" width="1600" height="900"><figcaption>AI 생성 배경 이미지 · 오른쪽은 과학기술정보통신부 「모두의 AI」 안내 그림(2026.10.26 보도자료 붙임)</figcaption></figure><div class="nl-meta"><span class="nl-cat">AI 도구</span><time datetime="2026-12-05">2026. 12. 5</time></div><h3>「모두의 AI」 12월 15일 출시 예정, 에이닷올·톡톡박사·이음큐브 무료 제공</h3><p class="nl-sum">과기정통부가 12월 2일 전 국민 AI 서비스 이름을 「모두의 AI」로 확정하고, 12월 15일(화) SKT 에이닷올·카카오 톡톡박사·KT 이음큐브를 함께 내놓는다고 밝혔습니다. 과기정통부 안내 자료에는 기본 AI 서비스를 구독료 없이 제공한다고 적혀 있습니다.</p><a class="nl-read" aria-label="「모두의 AI」 12월 15일 출시 예정, 에이닷올·톡톡박사·이음큐브 무료 제공 노트 읽기" href="news/modu-ai-free-launch-dec-15.html">노트 읽기 →</a></article><article class="nl-item" id="google-search-history-ai-training-control"><figure class="nl-fig"><img src="img/google-search-history-ai-training-control.webp" alt="햇살 드는 거실 낮은 탁자 위에 화면이 켜진 스마트폰, 펼친 종이 지도, 작은 종이 쇼핑백, 머그컵이 놓인 사진 위에 &#x27;검색 기록은 켜 둔 채 AI 학습만 끄는 설정&#x27; 제목과 &#x27;구글 · 전 세계 순차 적용&#x27; 띠가 있고, 오른쪽에 Google 앱 아이콘이 놓인 그림" loading="lazy" width="1600" height="900"><figcaption>AI 생성 배경 이미지 · 오른쪽은 앱스토어의 Google 앱 아이콘(Google)</figcaption></figure><div class="nl-meta"><span class="nl-cat">AI 도구</span><time datetime="2026-12-05">2026. 12. 5</time></div><h3>구글 검색 기록은 켜 둔 채 AI 학습만 끄는 설정, 적용 대상과 바꾸는 순서</h3><p class="nl-sum">구글이 11월 30일 검색 서비스 기록은 켜 둔 채 생성형 AI 모델 학습만 끄는 설정을 발표했습니다. 검색·지도·쇼핑 등이 대상이고, 앞으로 몇 달 동안 전 세계에 차례로 적용됩니다.</p><a class="nl-read" aria-label="구글 검색 기록은 켜 둔 채 AI 학습만 끄는 설정, 적용 대상과 바꾸는 순서 노트 읽기" href="news/google-search-history-ai-training-control.html">노트 읽기 →</a></article><article class="nl-item" id="moe-msit-school-genai-guidebook"><figure class="nl-fig"><img src="img/moe-msit-school-genai-guidebook.webp" alt="아무도 없는 밝은 교실 교탁 위에 표지에 글자 없는 얇은 안내 책자 두 권과 태블릿이 놓인 사진 위에 &#x27;생성형 AI 활용 안내서&#x27; &#x27;학생용·교사용 연내 확정&#x27; 제목과 &#x27;교육부·과기정통부 12월 4일&#x27; 띠가 있는 그림" loading="lazy" width="1600" height="900"><figcaption>AI 생성 이미지 · 실제 교실이나 안내서 실물이 아님</figcaption></figure><div class="nl-meta"><span class="nl-cat">AI 교육</span><time datetime="2026-12-05">2026. 12. 5</time></div><h3>초·중등 생성형 AI 활용 안내서, 학생용·교사용 연내 확정해 학교 배포 계획</h3><p class="nl-sum">교육부·과기정통부가 12월 4일 AI 인재양성 협력 전담팀 2차 회의에서 초·중등 생성형 AI 활용 안내서(학생용·교사용)를 연내 확정해 학교에 배포할 계획이라고 밝혔습니다. 안내서 구성과 개발 경과, 대학 25곳 협력 논의를 정리했습니다.</p><a class="nl-read" aria-label="초·중등 생성형 AI 활용 안내서, 학생용·교사용 연내 확정해 학교 배포 계획 노트 읽기" href="news/moe-msit-school-genai-guidebook.html">노트 읽기 →</a></article><article class="nl-item" id="ai-song-sbs-inkigayo-first-win"><figure class="nl-fig"><img src="img/ai-song-sbs-inkigayo-first-win.webp" alt="보랏빛과 주황빛 조명이 켜진 빈 음악방송 무대 사진 위에 &#x27;AI 곡 인기가요 1위&#x27;, &#x27;점수 내역과 제작 방식&#x27; 제목과 &#x27;총점 4,997점 1위&#x27; 띠가 있는 그림" loading="lazy" width="1600" height="900"><figcaption>AI 생성 이미지 · 실제 방송 무대나 음반 표지가 아님</figcaption></figure><div class="nl-meta"><span class="nl-cat">AI 창작</span><time datetime="2026-12-05">2026. 12. 5</time></div><h3>AI 곡 인기가요 1위, 「꿈꾸던 어른이 되었나요?」 점수 내역과 제작 방식</h3><p class="nl-sum">AI 음악 프로젝트 머무르의 「꿈꾸던 어른이 되었나요?」가 11월 29일 SBS 「인기가요」 1위에 올랐습니다. SBS 공식 차트에서 총점 4,997점 가운데 음원 점수가 4,883점이고, 앨범·SNS·실시간 앱투표 점수는 0점입니다.</p><a class="nl-read" aria-label="AI 곡 인기가요 1위, 「꿈꾸던 어른이 되었나요?」 점수 내역과 제작 방식 노트 읽기" href="news/ai-song-sbs-inkigayo-first-win.html">노트 읽기 →</a></article><article class="nl-item" id="kice-ai-literacy-global-framework"><figure class="nl-fig"><img src="img/kice-ai-literacy-global-framework.webp" alt="햇살 드는 초등학교 교실 책상 위에 글자 없는 색색의 포스트잇이 붙은 투표판과 연필로 복도를 그린 종이, 색연필이 놓인 사진 위에 &#x27;AI 소양 4개 영역, AI가 틀리는 이유 수업&#x27; 제목과 &#x27;평가원 현장의 재구성 3호&#x27; 띠가 있는 그림" loading="lazy" width="1600" height="900"><figcaption>AI 생성 이미지 · 실제 수업 현장이나 발간물 화면이 아님</figcaption></figure><div class="nl-meta"><span class="nl-cat">AI 수업</span><time datetime="2026-12-05">2026. 12. 5</time></div><h3>평가원 AI 소양 교육 자료, 4개 영역과 AI가 틀리는 이유 배우는 수업 모형</h3><p class="nl-sum">한국교육과정평가원이 12월 3일 「KICE 현장의 재구성」 제3호 「AI 소양 교육 강화를 위한 글로벌 프레임워크 분석」을 발간했습니다. 국제 기준 비교표, AI 이해·협업·공존·융합 4개 영역, 디지털 기기 없이 하는 수업 모형의 단계와 가정 활동을 정리했습니다.</p><a class="nl-read" aria-label="평가원 AI 소양 교육 자료, 4개 영역과 AI가 틀리는 이유 배우는 수업 모형 노트 읽기" href="news/kice-ai-literacy-global-framework.html">노트 읽기 →</a></article><article class="nl-item" id="tossplace-pos-jangsa-ai"><figure class="nl-fig"><img src="img/tossplace-pos-jangsa-ai.webp" alt="아침 햇살이 드는 동네 카페 계산대 위 태블릿에 글자 없는 그래프가 떠 있는 사진 위에 &#x27;토스포스 AI 출시&#x27; &#x27;동네 매출 비교&#x27; 제목과 &#x27;토스 포스 카페·음식점&#x27; 띠가 있고, 오른쪽에 토스플레이스 공식 글의 동네 매출 비교 화면 이미지가 놓인 그림" loading="lazy" width="1600" height="900"><figcaption>AI 생성 배경 이미지 · 오른쪽은 토스플레이스 공식 글의 대표 이미지(토스플레이스 사장님 스토리)</figcaption></figure><div class="nl-meta"><span class="nl-cat">AI 창업</span><time datetime="2026-12-05">2026. 12. 5</time></div><h3>토스포스 AI(장사 AI) 출시, 오늘 장사 브리핑·동네 매출 비교와 이용 조건</h3><p class="nl-sum">토스플레이스가 11월 30일 토스 포스를 쓰는 카페·음식점용 AI 기능 &#x27;토스포스 AI&#x27;(앱 표시 이름 &#x27;장사 AI&#x27;)를 내놓았습니다. 오늘 장사 브리핑과 동네 매출 비교, 쓰는 곳과 요금 보도를 정리했습니다.</p><a class="nl-read" aria-label="토스포스 AI(장사 AI) 출시, 오늘 장사 브리핑·동네 매출 비교와 이용 조건 노트 읽기" href="news/tossplace-pos-jangsa-ai.html">노트 읽기 →</a></article></div><!--/nl-list-->
       <form class="nl-sub" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/news.html?subscribed=1">
         <input type="hidden" name="form-name" value="newsletter">
         <p hidden><label>비워 두세요 <input name="bot-field"></label></p>
@@ -475,32 +302,22 @@
         </div>
         <label class="nl-agree"><input type="checkbox" name="consent" value="동의" required> 자료 소식 발송을 위해 이메일을 수집·이용하는 데 동의합니다. (보관: 구독 해지 시까지)</label>
       </form>
-    </div>
-  </div>
 </section>
 
-<section class="section" id="faq" style="padding-top:0">
-  <div class="wrap">
-    <div class="head"><h2>자주 묻는 질문</h2></div>
-    <div class="faq">
+<section class="collab" id="collab">
+  <div class="wrap collab-in">
+    <div class="faq" id="faq">
+      <p class="eyebrow">FAQ</p>
+      <h2>자주 묻는 질문</h2>
+      <div>
       <details><summary>AI융합 예술교육이란 무엇인가요?</summary><p>AI 도구와 음악·미술 활동을 결합해, 학습자가 자기 생각을 작품으로 완성하도록 돕는 교육입니다.</p></details>
       <details><summary>태블릿만으로 수업할 수 있나요?</summary><p>가능합니다. 다만 사용할 AI 서비스의 기기 지원, 연령 기준, 계정 정책을 수업 전에 함께 확인합니다.</p></details>
       <details><summary>음악 경험이 없는 학생도 참여할 수 있나요?</summary><p>네. 악보를 몰라도 됩니다. 좋아하는 말 한 줄에서 출발하도록 설계합니다.</p></details>
       <details><summary>보컬 교육과 진로교육을 함께 진행하나요?</summary><p>네. 노래로 자신을 표현하는 경험을 자기이해와 연결합니다. 구성은 대상과 목표에 맞춰 조정합니다.</p></details>
-    </div>
-
-    <div class="collab" id="collab">
-      <div>
-        <h3>ezsy 이지와<br>수업을 만들어 볼까요?</h3>
-        <p>학교와 기관, 교회와 공동체의 상황에 맞춰 수업과 무대를 설계합니다. 대상, 인원, 희망 시기를 남겨 주시면 검토 후 연락드립니다.</p>
-        <ul>
-          <li>학교 AI융합 예술 수업 · 동아리 · 늘봄</li>
-          <li>교사 · 학부모 대상 생성형 AI 활용 강의</li>
-          <li>보컬 · 뮤지컬 · 캘리그라피 지도</li>
-          <li>CCM 공연 · 찬양 집회 · 예술사역</li>
-        </ul>
       </div>
-      <form class="inq" name="inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/?sent=1#collab">
+    </div>
+      <form class="card inq" name="inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/?sent=1#collab">
+        <h2>ezsy 이지와 수업을 만들어 볼까요?</h2>
         <input type="hidden" name="form-name" value="inquiry">
         <p hidden><label>비워 두세요 <input name="bot-field"></label></p>
         <div class="inq-done" id="inq-done" role="status">문의가 접수되었습니다. 확인 후 남겨 주신 연락처로 회신드리겠습니다.</div>
@@ -511,33 +328,17 @@
         <label class="inq-agree"><input type="checkbox" name="consent" value="동의" required> 문의 회신을 위해 기관명 · 성함 · 이메일을 수집 · 이용하는 데 동의합니다. (보관: 회신 후 1년)</label>
         <button class="btn" type="submit">문의 보내기</button>
       </form>
-    </div>
   </div>
+  <footer class="wrap foot">
+    <p><b>ezsy 이지</b> · 어려운 것을 쉽게, 나답게 · AI융합 예술교육가 이지연의 교육 브랜드</p>
+    <p>© <span id="yr"></span> 이지연 · easyiji.netlify.app</p>
+  </footer>
 </section>
 </main>
 
-<footer>
-  <div class="wrap foot">
-    <div class="foot-brand">
-      <b class="brand">ezsy<em>이지</em></b>
-      <p>어려운 것을 쉽게, 나답게<br>AI융합 예술교육가 이지연의 교육 브랜드</p>
-    </div>
-    <nav class="foot-nav" aria-label="바로가기">
-      <b>바로가기</b>
-      <a href="#programs">프로그램</a><a href="#music">음반·음원</a><a href="#books">저서</a><a href="#career">이력</a><a href="news.html">이지 자료실</a>
-    </nav>
-    <div class="foot-nav">
-      <b>함께하기</b>
-      <a href="#collab">강의 문의</a><a href="#news">자료 소식 받기</a>
-      <a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012648228" target="_blank" rel="noopener">저서 보기 (교보문고)</a>
-    </div>
-  </div>
-  <div class="wrap foot-base"><span>© <span id="yr"></span> 이지연 · ezsy 이지</span><span>easyiji.netlify.app</span></div>
-</footer>
-
 <script src="news.js"></script>
 <script src="news-ui.js"></script>
-<script>renderNews({list:"nl-list",chips:"nl-chips",older:"nl-older",feature:6});</script>
+<script>renderNews({list:"nl-list",limit:6});</script>
 <script>
 const QS=[
  {q:'가장 즐거운 순간은 언제인가요?',o:[['노래나 음악을 들을 때','music'],['그림이나 디자인을 할 때','visual'],['친구 이야기를 들을 때','people'],['새로운 도구를 만져 볼 때','tech']]},
@@ -577,6 +378,22 @@ if(/[?&]sent=1/.test(location.search)){const d=document.getElementById('inq-done
 const menu=$('menu'),links=$('links');
 menu.onclick=()=>{const o=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(o))};
 links.querySelectorAll('a').forEach(a=>a.onclick=()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false')});
+</script>
+<script>
+/* 나의 가능성 발견 스튜디오: '왜 이지' 구역의 카드를 누르면 창으로 엽니다 (주소 끝이 #studio면 바로 열림) */
+(function(){
+  var d=document.getElementById('studio'),o=document.getElementById('studio-open'),x=document.getElementById('studio-close');
+  function open(){if(d.showModal){if(!d.open)d.showModal()}else d.setAttribute('open','')}
+  function shut(){if(d.close)d.close();else d.removeAttribute('open')}
+  o.onclick=open;x.onclick=shut;
+  d.addEventListener('click',function(e){if(e.target===d)shut()});
+  d.addEventListener('close',function(){o.focus()});
+  if(location.hash==='#studio')open();
+  /* 수업 찾기: 고른 관심 분야의 수업 카드로 이동합니다 */
+  var t=document.getElementById('f-topic'),g=document.getElementById('f-go');
+  function sync(){g.href='#'+t.value}
+  t.onchange=sync;sync();
+})();
 </script>
 </body>
 </html>
