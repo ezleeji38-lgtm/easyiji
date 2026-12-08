@@ -2,8 +2,8 @@
 
 AI융합 예술교육가 이지연의 교육 브랜드 홈페이지입니다.
 
-- 홈페이지: https://easyiji.netlify.app
-- 자료실: https://easyiji.netlify.app/news.html
+- 홈페이지: https://easyiji.com
+- 자료실: https://easyiji.com/news.html
 
 ## 파일 구성
 - `index.html` 첫 화면과 모든 섹션
